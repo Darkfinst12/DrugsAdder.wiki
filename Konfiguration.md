@@ -184,8 +184,6 @@ Der Standardwert ist:
 resetItemSmelting: true
 ```
 
-#
-
 **Für Entwickler:**
 <br>
 Unter dem Punkt ``debugLogg`` kann angepasst werden, ob Debug-Informationen in der Konsole angezeigt werden sollen.
