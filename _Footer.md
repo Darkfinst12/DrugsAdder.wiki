@@ -1,1 +1,1 @@
-[[Home](https://github.com/Darkfinst12/DrugsAdder/wiki)]
+[[Home](https://github.com/Darkfinst12/DrugsAdder/wiki)] [[Source](https://github.com/Darkfinst12/DrugsAdder)]
