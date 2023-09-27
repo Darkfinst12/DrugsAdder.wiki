@@ -34,8 +34,8 @@ loadDataAsync: true
 
 ***
 
-### Texturen ändern
-## **Labortisch**
+## Texturen ändern
+### **Labortisch**
 
 Möchtest du die Textur des Labortisches ändern, so kannst du dies im Texturenpacket machen.
 Beachte jedoch folgende Einstellungen in der Config:
