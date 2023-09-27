@@ -136,13 +136,13 @@ Der Standardwert ist:
 logSeedLoadError: true
 ```
 
-*Für Entwickler:*
+**Für Entwickler:**
 Unter dem Punkt ``debugLogg`` kann angepasst werden, ob Debug-Informationen in der Konsole angezeigt werden sollen.
 Der Standardwert ist:
+
 ```yaml
 debugLogg: false
 ```
-
 
 ***
 
