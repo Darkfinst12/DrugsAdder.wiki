@@ -196,6 +196,238 @@ Der Standardwert ist:
 debugLogg: false
 ```
 
+#
+
+## **Eigene Items**
+
+Unter dem Punkt ``customItems`` können eigene Items erstellt werden. Hier ein Beispiel:
+
+```yaml
+  #Name des CustomItems - Dies ist die ID des CustomItems, die NamespacedID ist dann drugsadder:CUSTOMITEM_NAME
+  cocaine:
+    #Displayname vom Item
+    #Du kannst auch Farbcodes mit '&' verwenden - Beispiel: '&7This is a Name'.
+    #Du kannst auch Unicode-Zeichen verwenden - Beispiel: '\uE000'
+    #Wenn der Name zu lang ist, wird er von Minecraft abgeschnitten und man sieht nicht den ganzen Namen.
+    name: '&fCocaine'
+    #Material des Gegenstandes - Hier sind nur Gegenstände aus Minecraft erlaubt
+    material: 'paper'
+    #Die Beschreibung des Gegenstandes - Du kannst so viele Zeilen hinzufügen, wie du willst, füge einfach ein '-' vor der Zeile ein.
+    #Du kannst auch Farbcodes mit '&' verwenden - Beispiel: '&7This is a Name'.
+    #Du kannst auch Unicode-Zeichen verwenden - Beispiel: '\uE000'
+    #Wenn deine Lore zu lang ist, wird sie von Minecraft abgeschnitten und du wirst nicht die ganze Lore sehen.
+    lore:
+      - '&7Cocaine'
+    #CustomModelData von dem Item
+    #Beachten, dass das Modell aus dem höchsten Texturenpacket des Benutzers entnommen wird, welches diese hat.
+    customModelData: 1
+```
+
+#
+
+## **Rezepte**
+
+Unter dem Punkt ``recipes`` können eigene Rezepte erstellt werden. Dabei gibt es folgende Arten von Rezepten:
+
+### **Fass**
+
+Unter dem Punkt ``barrel`` können Fass rezepte erstellt werden. Hier ein Beispiel:
+
+```yaml
+    #Name des Rezeptes - Dies ist die ID des Rezeptes, die NamespacedID ist dann drugsadder:RECIPE_NAME
+    dirty_cocaine:
+      #Wie lange das Rezept dauert - In Minuten
+      duration: 10
+      #Wie lange das Rezept maximal noch liegen darf, nachdem es fertig ist - In Minuten
+      processOverdueAcceptance: 5.5
+      #Die Materialien des Rezepts - Du kannst maximal 3 Materialien hinzufügen
+      #Die Position des Materials spielt keine Rolle.
+      materials:
+        1:
+          #Das Material des ItemStacks - Verwende einfach eine gültige NamespacedID eines Gegenstandes, es kann ein CustomItem sein
+          #CustomItems können in dem CustomItems Abschnitt konfiguriert werden oder ein anderes Plugin verwenden, das CustomItems hinzufügt und mit DrugsAdder kompatibel ist.
+          itemStack: 'minecraft:coal'
+          #Die Anzahl dieses Materials, die für dieses Rezept erforderlich sind
+          amount: 1
+          #Der MatchType des Materials - Du kannst zwischen ALL, CONTAINS_LORE, CONTAINS_NAME, EXACT_CMD, EXACT_LORE, EXACT_NAME, VANNILA wählen
+          #Du kannst MatchTypes auch mit einem ',' kombinieren - Beispiel: "EXACT_NAME,EXACT_LORE"
+          matchType: "ALL"
+        2:
+          itemStack: 'drugsadder:coca'
+          amount: 4
+          matchType: "ALL"
+      #Das Ergebnis des Rezepts - Vor dem '/' ist der ItemStack und nach dem '/' ist die Anzahl
+      result: 'drugsadder:dirty_cocaine/1'
+```
+
+### **Werkbank**
+
+Unter dem Punkt ``crafting`` können Werkbank rezepte erstellt werden. Hier ein Beispiel:
+
+```yaml
+    #Name des Rezeptes - Dies ist die ID des Rezeptes, die NamespacedID ist dann drugsadder:RECIPE_NAME
+    dirty_cocaine:
+      #Ob das Rezept geformt ist oder nicht
+      isShaped: true
+      #Die Form des Rezeptes - Du musst 3 Zeilen hinzufügen und 3 Zeichen pro Zeile
+      shape:
+        - 'XVX'
+        - 'XVX'
+        - 'XVX'
+      #Die Materialien des Rezepts - Du kannst maximal 9 Materialien hinzufügen
+      #Die Position des Materials spielt keine Rolle, aber die Section muss in der Shape sein
+      materials:
+        #Die Schlüssel sind die Zeichen in der From
+        X:
+          #Das Material des ItemStacks - Verwende einfach eine gültige NamespacedID eines Gegenstandes, es kann ein CustomItem sein
+          #CustomItems können in dem CustomItems Abschnitt konfiguriert werden oder ein anderes Plugin verwenden, das CustomItems hinzufügt und mit DrugsAdder kompatibel ist
+          itemStack: 'minecraft:coal'
+          #Die Anzahl dieses Materials, die für dieses Rezept erforderlich sind
+          amount: 1
+          #Ein MatchType ist nicht erforderlich da er immer VANILLA ist
+        V:
+          itemStack: 'drugsadder:coca'
+          amount: 4
+      #Das Ergebnis des Rezepts - Vor dem '/' ist der ItemStack und nach dem '/' ist die Anzahl
+      result: 'drugsadder:dirty_cocaine/6'
+```
+
+### **Crafter**
+
+Unter dem Punkt ``crafter`` können Crafter rezepte erstellt werden. Hier ein Beispiel:
+
+```yaml
+    #Name des Rezeptes - Dies ist die ID des Rezeptes, die NamespacedID ist dann drugsadder:RECIPE_NAME
+    dirty_cocaine:
+      #Ob das Rezept geformt ist oder nicht
+      isShaped: true
+      #Die Form des Rezeptes - Du musst 5 Zeilen hinzufügen und 5 Zeichen pro Zeile
+      shape:
+        - 'OXVXO'
+        - 'OXVXO'
+        - 'OXVXO'
+        - 'OXVXO'
+        - 'OXVXO'
+      #Die Zeit die benötigt wird, um das Rezept zu verarbeiten - In Sekunden
+      processingTime: 10.0
+      #Die Anzahl der Spieler, die für das Rezept benötigt werden
+      requiredPlayers: 1
+      #Die Materialien des Rezepts - Du kannst maximal 25 Materialien hinzufügen
+      #Die Position des Materials spielt keine Rolle, aber die Section muss in der Shape sein
+      materials:
+        #The Shape Key
+        X:
+          #Das Material des ItemStacks - Verwende einfach eine gültige NamespacedID eines Gegenstandes, es kann ein CustomItem sein
+          #CustomItems können in dem CustomItems Abschnitt konfiguriert werden oder ein anderes Plugin verwenden, das CustomItems hinzufügt und mit DrugsAdder kompatibel ist.
+          itemStack: 'minecraft:coal'
+          #Die Anzahl dieses Materials, die für dieses Rezept erforderlich sind
+          amount: 1
+          #Der MatchType des Materials - Du kannst zwischen ALL, CONTAINS_LORE, CONTAINS_NAME, EXACT_CMD, EXACT_LORE, EXACT_NAME, VANNILA wählen
+          #Du kannst MatchTypes auch mit einem ',' kombinieren - Beispiel: "EXACT_NAME,EXACT_LORE"
+          matchType: "ALL"
+        V:
+          itemStack: 'drugsadder:coca'
+          amount: 4
+          matchType: "ALL"
+        #Das Ergebnis des Rezepts - Vor dem '/' ist der ItemStack und nach dem '/' ist die Anzahl
+      result: 'drugsadder:dirty_cocaine/6'
+```
+
+### **Offen**
+
+Unter dem Punkt ``furnace`` können Offen rezepte erstellt werden. Hier ein Beispiel:
+```yaml
+    #Name des Rezeptes - Dies ist die ID des Rezeptes, die NamespacedID ist dann drugsadder:RECIPE_NAME
+    cocaine:
+      #Der Typ des Rezeptes - Du kannst zwischen FURNACE, SMOKING, BLASTING wählen
+      recipeType: "FURNACE"
+      #Wie lange das Rezept dauert - In Sekunden
+      cookingTime: 100
+      #Die Erfahrung, die der Spieler erhält, wenn er das Rezept ausführt
+      exp: 0
+      #Das Material des Rezepts - Du kannst maximal 1 Material hinzufügen
+      material:
+        #Das Material des ItemStacks - Verwende einfach eine gültige NamespacedID eines Gegenstandes, es kann ein CustomItem sein
+        #CustomItems können in dem CustomItems Abschnitt konfiguriert werden oder ein anderes Plugin verwenden, das CustomItems hinzufügt und mit DrugsAdder kompatibel ist.
+        itemStack: 'drugsadder:dirty_cocaine'
+        #Die Anzahl is immer 1
+        #Ein MatchType ist nicht erforderlich da er immer VANILLA ist
+      #Das Ergebnis des Rezepts - Vor dem '/' ist der ItemStack und nach dem '/' ist die Anzahl
+      result: 'drugsadder:cocaine/1'
+```
+
+### **Presse**
+
+Unter dem Punkt ``press`` können Pressen rezepte erstellt werden. Hier ein Beispiel:
+```yaml
+    #Name des Rezeptes - Dies ist die ID des Rezeptes, die NamespacedID ist dann drugsadder:RECIPE_NAME
+    cocaine_pills:
+      #Wie lange das Rezept dauert - In Sekunden
+      duration: 2.0
+      #Die Form des Rezeptes - Verwende einfach ein gültiges NamespacedID eines Gegenstandes, es kann ein CustomItem sein
+      mold: 'drugsadder:pill_mold'
+      #Ob die Form zurückgegeben werden soll, wenn das Rezept abgeschlossen ist
+      returnMold: true
+      #Die Materialien des Rezepts - Du kannst so viele Materialien hinzufügen, wie du willst
+      #Die Position des Materials spielt keine Rolle
+      #Es Wird empfohlen nicht mehr als 3 Materialien zu verwenden
+      materials:
+        1:
+          #Das Material des ItemStacks - Verwende einfach eine gültige NamespacedID eines Gegenstandes, es kann ein CustomItem sein
+          #CustomItems können in dem CustomItems Abschnitt konfiguriert werden oder ein anderes Plugin verwenden, das CustomItems hinzufügt und mit DrugsAdder kompatibel ist
+          itemStack: 'drugsadder:dirty_cocaine'
+          #Die Anzahl dieses Materials, die für dieses Rezept erforderlich sind
+          amount: 1
+          #Der MatchType des Materials - Du kannst zwischen ALL, CONTAINS_LORE, CONTAINS_NAME, EXACT_CMD, EXACT_LORE, EXACT_NAME, VANNILA wählen
+          #Du kannst MatchTypes auch mit einem ',' kombinieren - Beispiel: "EXACT_NAME,EXACT_LORE"
+          matchType: "ALL"
+      #Das Ergebnis des Rezepts - Vor dem '/' ist der ItemStack und nach dem '/' ist die Anzahl
+      result: 'drugsadder:cocaine_pills/1'
+```
+
+### **Labortische**
+
+Unter dem Punkt ``table`` können Labortischrezepte erstellt werden. Hier ein Beispiel:
+```yaml
+    #Name des Rezeptes - Dies ist die ID des Rezeptes, die NamespacedID ist dann drugsadder:RECIPE_NAME
+    mein_rezept:
+      #Du kannst das Rezept aus bis zu zwei Materialien erstellen
+      #Der Filter, welcher für das erste Material benötigt wird
+      filterOne: 'minecraft:paper/1'
+      #Ob der Filter verbraucht werden soll
+      consumeFilterOne: true
+      #Der Brennstoff, welcher für das erste Material benötigt wird
+      fuelOne: 'minecraft:coal/1'
+      #Die Zeit, die benötigt wird, um das erste Material zu verarbeiten - In Sekunden
+      processingTimeOne: 10.0
+      #Der Filter, welcher für das zweite Material benötigt wird
+      filterTwo: 'minecraft:paper/1'
+      #Ob der Filter verbraucht werden soll
+      consumeFilterTwo: true
+      #Der Brennstoff, welcher für das zweite Material benötigt wird
+      fuelTwo: 'minecraft:coal/1'
+      #Die Zeit, die benötigt wird, um das zweite Material zu verarbeiten - In Sekunden
+      processingTimeTwo: 10.0
+      #Die Position des Materials spielt eine Rolle
+      #1 = one, 2 = two
+      materials:
+        1:
+          #Das Material des ItemStacks - Verwende einfach eine gültige NamespacedID eines Gegenstandes, es kann ein CustomItem sein
+          #CustomItems können in dem CustomItems Abschnitt konfiguriert werden oder ein anderes Plugin verwenden, das CustomItems hinzufügt und mit DrugsAdder kompatibel ist.
+          itemStack: 'drugsadder:dirty_cocaine'
+          #Die Anzahl dieses Materials, die für dieses Rezept erforderlich sind
+          amount: 1
+          #Der MatchType des Materials - Du kannst zwischen ALL, CONTAINS_LORE, CONTAINS_NAME, EXACT_CMD, EXACT_LORE, EXACT_NAME, VANNILA wählen
+          #Du kannst MatchTypes auch mit einem ',' kombinieren - Beispiel: "EXACT_NAME,EXACT_LORE"
+          matchType: "ALL"
+        2:
+          itemStack: 'drugsadder:dirty_cocaine'
+          amount: 1
+          matchType: "ALL"
+          #Das Ergebnis des Rezepts - Vor dem '/' ist der ItemStack und nach dem '/' ist die Anzahl
+      result: 'drugsadder:cocaine/1'
+```
+
 ***
 
 ## Texturen ändern
