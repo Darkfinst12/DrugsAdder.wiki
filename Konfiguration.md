@@ -17,8 +17,9 @@ Die config kann frei editiert und nach Belieben angepasst werden. Die Änderunge
 Alle Teile der Config sind kommentiert. Die Kommentare enthalten Erklärungen und Beispiele.
 
 Die bereits vorhandenen Rezepte, Drogen, Pflanzen und Einstellungen sind gleichzeitig Beispiele, um z.B. eigene Rezepte zu erstellen.
-#
+# 
 **Einstellungen**
+
 Unter dem Punkt ``language`` kann die Sprach des Plugins verändert werden. Hierbei ist der angegebene Name der Datei, welche im Ordner `languages/` zu finden ist.
 Für die deutsche Sprache:
 ```yaml
@@ -30,6 +31,12 @@ Der Standardwert ist:
 ```yaml
 loadDataAsync: true
 ```
+#
+
+### Texturen ändern
+**Labortisch**
+Möchtest du die Textur des Labortisches ändern, so kannst du dies im Texturenpacket machen.
+Beachte jedoch folgende Einstellungen in der Config:
 
 Unter dem Punkt ``tableTitleArray`` kann angepasst werden, wo der Titel des Labortisches sein soll.
 
@@ -41,5 +48,35 @@ Der Standardwert ist:
 ```yaml
 tableTitleArray: "-7,-4,12,-2"
 ```
+
+Unter dem Punkt ``tableStates`` kann angepasst werden, was die Unicodecharaktere für den jeweiligen State sind.
+Die Standardwerte sind:
+```yaml
+tableStates:
+  0: "\uF000"
+  1: "\uF001"
+  2: "\uF002"
+  3: "\uF003"
+  4: "\uF004"
+  5: "\uF005"
+  6: "\uF006"
+  7: "\uF007"
+  8: "\uF008"
+  9: "\uF009"
+  10: "\uF00A"
+  11: "\uF00B"
+  12: "\uF00C"
+  13: "\uF00D"
+  14: "\uF00E"
+  16: "\uF00F"
+  17: "\uF011"
+  18: "\uF012"
+  19: "\uF013"
+  20: "\uF014"
+```
+
+Die Charakters werden im Texturenpacket unter `assets/minecraft/font/default.json` definiert.
+Die Texturen sind unter `assets/minecraft/textures/font/` zu finden.
+
 
 
