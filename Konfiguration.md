@@ -35,9 +35,10 @@ loadDataAsync: true
 ***
 
 ## Texturen ändern
+Ändere nur die Texturen, wenn Du Ahnung von Texturenpacketen hast, ansonsten kann es zu Problemen führen
 ### **Labortisch**
 
-Möchtest du die Textur des Labortisches ändern, so kannst du dies im Texturenpacket machen.
+Möchtest Du die Textur des Labortisches ändern, so kannst Du dies im Texturenpacket machen.
 Beachte jedoch folgende Einstellungen in der Config:
 
 Unter dem Punkt ``tableTitleArray`` kann angepasst werden, wo der Titel des Labortisches sein soll.
