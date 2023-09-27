@@ -1,0 +1,64 @@
+Welche Struckturen gibt es und wie werden sie benutzt:
+
+* [Fass](#Fass)
+* [Werkbank](#Werkbank)
+* [Crafter](#Crafter)
+* [Offen](#Offen)
+* [Presse](#Presse)
+* [Labortische](#Labortische)
+
+***
+
+## Fass:
+
+Ein Fass wird aus zwei Fässern, sieben fichten Falltüren und einem Schild gebaut.
+<br>
+Auf das Schild wird Fass geschrieben, um es zu registrieren.
+<br>
+Sollte dies Erfolgreich sein so sollte es standardmäßig diese Nachricht ausgeben:
+<br>
+'Das Fass wurde erfolgreich erstellt'
+<br>
+Sollte das Fass nicht korrekt gebaut sein so sollte es diese Nachricht ausgeben:
+<br>
+'Dieses Fass ist nicht korrekt gebaut!'
+
+## Werkbank:
+
+Einfach eine normale Werkbank
+
+## Crafter:
+
+## Offen:
+
+Einfach ein normaler Offen oder ein Schmelzofen oder ein Räucherofen
+
+## Presse:
+
+Eine Press wird aus drei glatten quartz Treppen, einem magma Block, einem Amboss, einem Eisenblock, einem Hebel, einem
+Piston und einem Schild gebaut.
+<br>
+Auf das Schild wird Presse geschrieben, um es zu registrieren.
+<br>
+Sollte dies Erfolgreich sein so sollte es standardmäßig diese Nachricht ausgeben:
+<br>
+'Die Presse wurde erfolgreich erstellt'
+<br>
+Sollte die Presse nicht korrekt gebaut sein so sollte es diese Nachricht ausgeben:
+<br>
+'Die Presse ist nicht korrekt gebaut!'
+
+## Labortische:
+
+Ein Labortisch wird aus vier glatten quartz Treppen, einer glatten quartz Stufe, einem Kessel, einer Kiste, einem
+Lagerfeuer und einem Braustand gebaut.
+<br>
+Auf das Schild wird Labortisch geschrieben, um es zu registrieren.
+<br>
+Sollte dies Erfolgreich sein so sollte es standardmäßig diese Nachricht ausgeben:
+<br>
+'Der Labortisch wurde erfolgreich erstellt'
+<br>
+Sollte der Labortisch nicht korrekt gebaut sein so sollte es diese Nachricht ausgeben:
+<br>
+'Der Labortisch ist nicht korrekt gebaut!'
