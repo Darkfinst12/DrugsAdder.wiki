@@ -29,6 +29,18 @@ Einfach eine normale Werkbank
 
 ## Crafter:
 
+Ein Crafter wird aus einer Werkbank und einem Schild gebaut.
+<br>
+Auf das Schild wird Crafter geschrieben, um es zu registrieren.
+<br>
+Sollte dies Erfolgreich sein so sollte es standardmäßig diese Nachricht ausgeben:
+<br>
+'Der Crafter wurde erfolgreich erstellt'
+<br>
+Sollte der Crafter nicht korrekt gebaut sein so sollte es diese Nachricht ausgeben:
+<br>
+'Der Crafter ist nicht korrekt gebaut!'
+
 ## Offen:
 
 Einfach ein normaler Offen oder ein Schmelzofen oder ein Räucherofen
