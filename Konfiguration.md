@@ -17,8 +17,8 @@ Die config kann frei editiert und nach Belieben angepasst werden. Die Änderunge
 Alle Teile der Config sind kommentiert. Die Kommentare enthalten Erklärungen und Beispiele.
 
 Die bereits vorhandenen Rezepte, Drogen, Pflanzen und Einstellungen sind gleichzeitig Beispiele, um z.B. eigene Rezepte zu erstellen.
-# 
-**Einstellungen**
+
+## **Einstellungen**
 
 Unter dem Punkt ``language`` kann die Sprach des Plugins verändert werden. Hierbei ist der angegebene Name der Datei, welche im Ordner `languages/` zu finden ist.
 Für die deutsche Sprache:
@@ -31,10 +31,11 @@ Der Standardwert ist:
 ```yaml
 loadDataAsync: true
 ```
-#
+
+***
 
 ### Texturen ändern
-**Labortisch**
+## **Labortisch**
 
 Möchtest du die Textur des Labortisches ändern, so kannst du dies im Texturenpacket machen.
 Beachte jedoch folgende Einstellungen in der Config:
@@ -81,7 +82,7 @@ Die Charakters werden im Texturenpacket unter `assets/minecraft/font/default.jso
 Die Texturen sind unter `assets/minecraft/textures/font/` zu finden.
 
 
-**Crafter**
+### **Crafter**
 
 Möchtest du die Textur des Crafters ändern, so kannst du dies im Texturenpacket machen.
 Beachte jedoch folgende Einstellungen in der Config:
