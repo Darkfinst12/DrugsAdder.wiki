@@ -1,10 +1,19 @@
 Die Config.yml enthält:
 
-* Einstellungen
-* Eigene Items
-* Rezepte
-* Drogen
-* Pflanzen
+* [Einstellungen](#Einstellungen)
+* [Eigene Items](#Eigene-Items)
+* [Rezepte](#Rezepte)
+    * [Fass](#Fass)
+    * [Werkbank](#Werkbank)
+    * [Crafter](#Crafter)
+    * [Offen](#Offen)
+    * [Presse](#Presse)
+    * [Labortische](#Labortische)
+* [Drogen](#Drogen)
+* [Pflanzen](#Pflanzen)
+* [Texturen ändern](#Texturen-ändern)
+    * [Labortisch](#Labortisch)
+    * [Crafter](#Crafter)
 
 # Wichtig
 
@@ -22,7 +31,7 @@ Alle Teile der Config sind kommentiert. Die Kommentare enthalten Erklärungen un
 Die bereits vorhandenen Rezepte, Drogen, Pflanzen und Einstellungen sind gleichzeitig Beispiele, um z.B. eigene Rezepte
 zu erstellen.
 
-## **Einstellungen**
+## Einstellungen
 
 Unter dem Punkt ``language`` kann die Sprach des Plugins verändert werden. Hierbei ist der angegebene Name der Datei,
 welche im Ordner `languages/` zu finden ist.
@@ -194,7 +203,9 @@ Der Standardwert ist:
 debugLogg: false
 ```
 
-## **Eigene Items**
+***
+
+## Eigene Items
 
 Unter dem Punkt ``customItems`` können eigene Items erstellt werden. Hier ein Beispiel:
 
@@ -219,11 +230,13 @@ Unter dem Punkt ``customItems`` können eigene Items erstellt werden. Hier ein B
     customModelData: 1
 ```
 
-## **Rezepte**
+***
+
+## Rezepte
 
 Unter dem Punkt ``recipes`` können eigene Rezepte erstellt werden. Dabei gibt es folgende Arten von Rezepten:
 
-### **Fass**
+### Fass
 
 Unter dem Punkt ``barrel`` können Fass rezepte erstellt werden. Hier ein Beispiel:
 
@@ -254,7 +267,7 @@ Unter dem Punkt ``barrel`` können Fass rezepte erstellt werden. Hier ein Beispi
       result: 'drugsadder:dirty_cocaine/1'
 ```
 
-### **Werkbank**
+### Werkbank
 
 Unter dem Punkt ``crafting`` können Werkbank rezepte erstellt werden. Hier ein Beispiel:
 
@@ -286,7 +299,7 @@ Unter dem Punkt ``crafting`` können Werkbank rezepte erstellt werden. Hier ein 
       result: 'drugsadder:dirty_cocaine/6'
 ```
 
-### **Crafter**
+### Crafter
 
 Unter dem Punkt ``crafter`` können Crafter rezepte erstellt werden. Hier ein Beispiel:
 
@@ -327,7 +340,7 @@ Unter dem Punkt ``crafter`` können Crafter rezepte erstellt werden. Hier ein Be
       result: 'drugsadder:dirty_cocaine/6'
 ```
 
-### **Offen**
+### Offen
 
 Unter dem Punkt ``furnace`` können Offen rezepte erstellt werden. Hier ein Beispiel:
 
@@ -351,7 +364,7 @@ Unter dem Punkt ``furnace`` können Offen rezepte erstellt werden. Hier ein Beis
       result: 'drugsadder:cocaine/1'
 ```
 
-### **Presse**
+### Presse
 
 Unter dem Punkt ``press`` können Pressen rezepte erstellt werden. Hier ein Beispiel:
 
@@ -381,7 +394,7 @@ Unter dem Punkt ``press`` können Pressen rezepte erstellt werden. Hier ein Beis
       result: 'drugsadder:cocaine_pills/1'
 ```
 
-### **Labortische**
+### Labortische
 
 Unter dem Punkt ``table`` können Labortischrezepte erstellt werden. Hier ein Beispiel:
 
@@ -424,6 +437,142 @@ Unter dem Punkt ``table`` können Labortischrezepte erstellt werden. Hier ein Be
           #Das Ergebnis des Rezepts - Vor dem '/' ist der ItemStack und nach dem '/' ist die Anzahl
       result: 'drugsadder:cocaine/1'
 ```
+
+***
+
+## Drogen
+
+Unter dem Punkt ``drugs`` können eigene Drogen erstellt werden. Hier ein Beispiel:
+
+```yaml
+  #Name der Droge - Dies ist die ID der Droge, die NamespacedID ist dann drugsadder:DRUG_NAME
+  cocaine:
+    #Welcher Gegenstand für die Droge verwendet wird - Verwende einfach eine gültige NamespacedID eines Gegenstandes, es kann ein CustomItem sein
+    #Beachte, dass der Gegenstand ein konsumierbarer Gegenstand sein muss
+    itemStack: 'drugsadder:cocaine'
+    #Der MatchType des Materials - Du kannst zwischen ALL, CONTAINS_LORE, CONTAINS_NAME, EXACT_CMD, EXACT_LORE, EXACT_NAME, VANNILA wählen
+    #Du kannst MatchTypes auch mit einem ',' kombinieren - Beispiel: "EXACT_NAME,EXACT_LORE"
+    #Der MatchType wird verwendet, um zu überprüfen, ob der konsumierte Gegenstand der Droge entspricht
+    matchType: "ALL"
+    #Hier kannst du konfigurieren, ob die Droge süchtig macht oder nicht
+    #Wenn du die Sucht deaktivieren möchtest, setze addictionAble auf false
+    addictionSettings:
+      #Ob die Droge süchtig macht oder nicht
+      addictionAble: true
+      #Die addictionPoints werden dem Spieler hinzugefügt, wenn die Droge konsumiert wird
+      addictionPoints: 10
+      #Wie oft der Spieler diese Droge konsumieren kann, bevor er eine Überdosis bekommt
+      #Für den Zeitraum, der Überdosis siehe overdoseTime
+      overdose: 3
+      #Der Zeitraum, in dem der Spieler eine Überdosis bekommt, wenn er die Droge zu oft konsumiert
+      #BSP: 600 bedeutet 10 Minuten, in diesen 10 Minuten kann der Spieler die Droge dreimal konsumieren, ohne eine Überdosis zu bekommen
+      overdoseTime: 600
+      #Die Zeit, die benötigt wird, um die addictionPoints in Minuten zu reduzieren
+      reductionTime: 10
+      #Die Anzahl der addictionPoints, die reduziert werden, wenn die Zeit abgelaufen ist
+      reductionAmount: 1
+      #Ob die addictionPoints nur reduziert werden sollen, wenn der Spieler online ist
+      reductionOnlyOnline: true
+      #Welche Effekte du bekommst, wenn du süchtig nach der Droge bist und sie konsumierst
+      #Füge einfach einen Wert von addictionPoints hinzu und dann eine Liste von Effekten
+      #Die Effekte werden von den addictionPoints des Spielers ausgewählt, wenn er nicht in der Liste ist, wird er der nächstgelegene Wert genommen
+      #Die Effekte sind Minecraft PotionEffects - Du kannst so viele hinzufügen, wie du willst
+      #Beispiel: 15: - 'PotionEffect{type=SPEED, minDuration=600, maxDuration=700, minLevel=1, maxLevel=2, probability=100, particles=true, icon=true}'
+      #Das bedeutet, wenn der Spieler 15 addictionPoints hat, erhält er den Effekt
+      #Wenn der Spieler 16 addictionPoints hat, erhält er auch den Effekt
+      consummation:
+        15:
+          - 'PotionEffect{type=SPEED, minDuration=600, maxDuration=700, minLevel=1, maxLevel=2, probability=100, particles=true, icon=true}'
+        30:
+          - 'PotionEffect{type=WEAKNESS, minDuration=600, maxDuration=700, minLevel=1, maxLevel=2, probability=30, particles=true, icon=true}'
+      #Welche Effekte du bekommst, wenn du süchtig nach der Droge bist und sie nicht konsumierst
+      #Füge einfach einen Wert von addictionPoints hinzu und dann eine Liste von Effekten
+      #Die Effekte werden von den addictionPoints des Spielers ausgewählt, wenn er nicht in der Liste ist, wird er der nächstgelegene Wert genommen
+      #Die Effekte sind Minecraft PotionEffects - Du kannst so viele hinzufügen, wie du willst
+      #Beispiel: 15: - 'PotionEffect{type=SPEED, minDuration=600, maxDuration=700, minLevel=1, maxLevel=2, probability=100, particles=true, icon=true}'
+      #Das bedeutet, wenn der Spieler 15 addictionPoints hat, erhält er den Effekt
+      #Wenn der Spieler 16 addictionPoints hat, erhält er auch den Effekt
+      deprivation:
+        15:
+          - 'PotionEffect{type=WEAKNESS, minDuration=600, maxDuration=700, minLevel=1, maxLevel=2, probability=30, particles=true, icon=true}'
+        30:
+          - 'PotionEffect{type=WEAKNESS, minDuration=600, maxDuration=700, minLevel=1, maxLevel=2, probability=30, particles=true, icon=true}'
+          - 'PotionEffect{type=SLOW, minDuration=600, maxDuration=700, minLevel=1, maxLevel=2, probability=30, particles=true, icon=true}'
+    #Die Effekte, die der Spieler erhält, wenn er die Droge konsumiert - Du kannst so viele hinzufügen, wie du willst
+    effects:
+      - 'PotionEffect{type=SPEED, minDuration=600, maxDuration=700, minLevel=1, maxLevel=2, probability=100, particles=true, icon=true}'
+    #Die Befehle welche ausgeführt werden, wenn die Droge konsumiert wird - Du kannst so viele hinzufügen, wie du willst
+    #Du kannst die folgenden Platzhalter verwenden: %player%, %drug%
+    #Du kannst auch Farbcodes mit '&' verwenden - Beispiel: 'say &7TDas ist ein Befehl'.
+    #Du kannst auch Unicode-Zeichen verwenden - Beispiel: '\uE000'
+    #Die Befehle werden vom Server ausgeführt
+    serverCommands:
+      - 'say %player% has %drug% consumed!'
+    #Spielerbefehle bedeutet, dass der Befehl vom Spieler ausgeführt wird
+    #Beachte, dass der Spieler die Berechtigung haben muss, den Befehl auszuführen
+    playerCommands:
+      - 'say Ich have %drug% consumed!'
+    #Die Nachricht, die an den Spieler gesendet wird, wenn die Droge konsumiert wird
+    #Du kannst die folgenden Platzhalter verwenden: %player%, %drug%
+    consumeMessage: 'Du hast %drug% konsumiert'
+    #Der Titel, der dem Spieler angezeigt wird, wenn die Droge konsumiert wird
+    #Du kannst die folgenden Platzhalter verwenden: %player%, %drug%
+    consumeTitle: 'Du has %drug% konsumiert'
+```
+
+***
+
+## Pflanzen
+
+Unter dem Punkt ``seeds`` können eigene Pflanzen (Samen) erstellt werden. Hier ein Beispiel:
+
+```yaml
+  #Name des Samens - Dies ist die ID des Samens du kannst jede NamespacedID verwenden die eine unterstützte Pflanze ist
+  "minecraft:wheat_seeds":
+    #Ob die Pflanze beim Ernten zerstört werden soll
+    destroyOnHarvest: true
+    #Wie lange die Pflanze zum Wachsen braucht - In Minuten
+    growTime: 60
+    #Der MatchType des Materials - Du kannst zwischen ALL, CONTAINS_LORE, CONTAINS_NAME, EXACT_CMD, EXACT_LORE, EXACT_NAME, VANNILA wählen
+    #Du kannst MatchTypes auch mit einem ',' kombinieren - Beispiel: "EXACT_NAME,EXACT_LORE"
+    matchType: "ALL"
+    #Die Werkzeuge, die verwendet werden können, um die Pflanze zu ernten - Du kannst so viele hinzufügen, wie du willst
+    #Es wird wie folgt geschrieben: "NamespacedID": damage - Es können CustomItems verwendet werden
+    #Die Zahl repräsentiert den Schaden, welchen das Werkzeug erhält, wenn es die Pflanze erntet
+    #Wenn der Schaden größer ist als die Haltbarkeit des Werkzeugs, wird das Werkzeug zerstört
+    #Es können nur Werkzeuge schaden erhalten, die eine Haltbarkeit haben
+    #Wenn du möchtest das sie keinen Schaden erhalten, setze den Schaden auf 0
+    #Die Verzauberung Haltbarkeit wird berücksichtigt
+    allowedTools:
+      "minecraft:air": 0
+      "minecraft:diamond_hoe": 1
+    #Die Drops, die die Pflanze fallen lässt, wenn sie geerntet wird - Du kannst so viele hinzufügen, wie du willst
+    #Die reihenfolge der Drops spielt keine Rolle
+    #Die Verzauberung Glück wird nicht berücksichtigt
+    drops:
+      1:
+        #Der ItemStack, der fallen gelassen wird - Verwende einfach eine gültige NamespacedID eines Gegenstandes, es kann ein CustomItem sein
+        itemStack: 'drugsadder:coca'
+        #Wie viele Items fallen gelassen werden sollen
+        amount: 1
+        #Die Wahrscheinlichkeit, dass der Drop fallen gelassen wird in Prozent - 100 bedeutet 100 %
+        #Die Wahrscheinlichkeit muss zwischen 0 und 100 liegen - Wenn die Wahrscheinlichkeit 0 ist, wird der Drop nicht fallen gelassen
+        #Die Wahrscheinlichkeit kann 3 Nachkommastellen haben - Beispiel: 50.333
+        probability: 100
+      2:
+        itemStack: 'drugsadder:shrooms'
+        amount: 1
+        probability: 50
+```
+
+Dabei kann folgende Liste an Pflanzen und Seeds verwendet werden:
+
+* Alle Samen
+* Alle Blumen
+* Alle Setzlinge
+* Alle Büsche
+* Alle Korallen
+* Alle Pilze
 
 ***
 
