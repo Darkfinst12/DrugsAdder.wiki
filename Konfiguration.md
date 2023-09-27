@@ -35,6 +35,7 @@ loadDataAsync: true
 
 ### Texturen ändern
 **Labortisch**
+
 Möchtest du die Textur des Labortisches ändern, so kannst du dies im Texturenpacket machen.
 Beachte jedoch folgende Einstellungen in der Config:
 
@@ -50,6 +51,7 @@ tableTitleArray: "-7,-4,12,-2"
 ```
 
 Unter dem Punkt ``tableStates`` kann angepasst werden, was die Unicodecharaktere für den jeweiligen State sind.
+Es muss immer von 0 bis 20 gehen, da es sonst zu Problemen kommen kann
 Die Standardwerte sind:
 ```yaml
 tableStates:
@@ -78,5 +80,39 @@ tableStates:
 Die Charakters werden im Texturenpacket unter `assets/minecraft/font/default.json` definiert.
 Die Texturen sind unter `assets/minecraft/textures/font/` zu finden.
 
+
+**Crafter**
+
+Möchtest du die Textur des Crafters ändern, so kannst du dies im Texturenpacket machen.
+Beachte jedoch folgende Einstellungen in der Config:
+
+Unter dem Punkt ``crafterTitleArray`` kann angepasst werden, wo der Titel des Crafters sein soll.
+
+Dabei sind die ersten zwei Werte für die Verschiebung des Unicode-Charakters zuständig, welcher das Bild des Labortisches anzeigt und die anderen zwei für die Verschiebung des eigentlichen Titels.
+Der erste Wert ist ein Multiplikator und der zweite ein Subtraktor.
+Der dritte Wert ist wieder ein Multiplikator und die vierte ein Additionswert.
+Für eine genaue Erklärung, wie die Werte verwendet werden, einfach in den JavaDocs nachschauen.
+Der Standardwert ist:
+```yaml
+crafterTitleArray: "0,8,10,-10"
+```
+
+Unter dem Punkt ``crafterStates`` kann angepasst werden, was die Unicodecharaktere für den jeweiligen State sind.
+Es muss immer von 0 bis 7 gehen, da es sonst zu Problemen kommen kann
+Die Standardwerte sind:
+```yaml
+tableStates:
+  0: "\uF020"
+  1: "\uF021"
+  2: "\uF022"
+  3: "\uF023"
+  4: "\uF024"
+  5: "\uF025"
+  6: "\uF026"
+  7: "\uF027"
+```
+
+Die Charakters werden im Texturenpacket unter `assets/minecraft/font/default.json` definiert.
+Die Texturen sind unter `assets/minecraft/textures/font/` zu finden.
 
 
