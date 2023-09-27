@@ -27,9 +27,9 @@ language: de
 <br>
 Unter dem Punkt ``loadDataAsync`` kann angepasst werden, ob die Daten des Plugins Synchron oder Asynchron geladen werden sollen.
 Der Standardwert ist:
-```yaml
+``yaml
 loadDataAsync: true
-```
+``
 <br>
 Unter dem Punkt ``tableTitleArray`` kann angepasst werden, wo der Titel des Labortisches sein soll.
 <br>
