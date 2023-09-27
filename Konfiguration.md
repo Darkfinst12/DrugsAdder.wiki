@@ -6,36 +6,150 @@ Die Config.yml enthält:
 * Drogen
 * Pflanzen
 
-# Wichtig  
-**Im Ordner configs/de/ gibt es eine deutsche config. Beim ersten Benutzen sollte die generierte config mit der deutschen ersetzt werden, damit alle Funktionen für die Sprache richtig funktionieren.**
+# Wichtig
+
+**Im Ordner configs/de/ gibt es eine deutsche config. Beim ersten Benutzen sollte die generierte config mit der
+deutschen ersetzt werden, damit alle Funktionen für die Sprache richtig funktionieren.**
 
 ***
 
 
-Die config kann frei editiert und nach Belieben angepasst werden. Die Änderungen werden nach Ausführen des Befehls 'drugsadder reload' oder nach eines Serverrestart übernommen.
+Die config kann frei editiert und nach Belieben angepasst werden. Die Änderungen werden nach Ausführen des Befehls '
+drugsadder reload' oder nach eines Serverrestart übernommen.
 
 Alle Teile der Config sind kommentiert. Die Kommentare enthalten Erklärungen und Beispiele.
 
-Die bereits vorhandenen Rezepte, Drogen, Pflanzen und Einstellungen sind gleichzeitig Beispiele, um z.B. eigene Rezepte zu erstellen.
+Die bereits vorhandenen Rezepte, Drogen, Pflanzen und Einstellungen sind gleichzeitig Beispiele, um z.B. eigene Rezepte
+zu erstellen.
 
 ## **Einstellungen**
 
-Unter dem Punkt ``language`` kann die Sprach des Plugins verändert werden. Hierbei ist der angegebene Name der Datei, welche im Ordner `languages/` zu finden ist.
+Unter dem Punkt ``language`` kann die Sprach des Plugins verändert werden. Hierbei ist der angegebene Name der Datei,
+welche im Ordner `languages/` zu finden ist.
 Für die deutsche Sprache:
+
 ```yaml
 language: de
 ```
 
-Unter dem Punkt ``loadDataAsync`` kann angepasst werden, ob die Daten des Plugins Synchron oder Asynchron geladen werden sollen.
+Unter dem Punkt ``loadDataAsync`` kann angepasst werden, ob die Daten des Plugins Synchron oder Asynchron geladen werden
+sollen.
 Der Standardwert ist:
+
 ```yaml
 loadDataAsync: true
 ```
 
+Unter dem Punkt ``logCustomItemLoadInfo`` kann angepasst werden, ob die Informationen über das Laden von CustomItems in
+der Konsole angezeigt werden sollen.
+Der Standardwert ist:
+
+```yaml
+logCustomItemLoadInfo: true
+```
+
+Unter dem Punkt ``logCustomItemLoadComplete`` kann angepasst werden, ob die abschließende Information über das Laden von
+CustomItems in der Konsole angezeigt werden soll.
+Der Standardwert ist:
+
+```yaml
+logCustomItemLoadComplete: true
+```
+
+Unter dem Punkt ``logCustomItemLoadError`` kann angepasst werden, ob die Fehlermeldungen beim Laden von CustomItems in
+der Konsole angezeigt werden sollen.
+Der Standardwert ist:
+
+```yaml
+logCustomItemLoadComplete: true
+```
+
+Unter dem Punkt ``logRecipeLoadInfo`` kann angepasst werden, ob die Informationen über das Laden von Rezepten in der
+Konsole angezeigt werden sollen.
+Der Standardwert ist:
+
+```yaml
+logRecipeLoadInfo: true
+```
+
+Unter dem Punkt ``logRecipeLoadComplete`` kann angepasst werden, ob die abschließende Information über das Laden von
+Rezepten in der Konsole angezeigt werden soll.
+Der Standardwert ist:
+
+```yaml
+logRecipeLoadComplete: true
+```
+
+Unter dem Punkt ``logRecipeLoadError`` kann angepasst werden, ob die Fehlermeldungen beim Laden von Rezepten in der
+Konsole angezeigt werden sollen.
+Der Standardwert ist:
+
+```yaml
+logRecipeLoadError: true
+```
+
+Unter dem Punkt ``logDrugLoadInfo`` kann angepasst werden, ob die Informationen über das Laden von Drogen in der Konsole
+angezeigt werden sollen.
+Der Standardwert ist:
+
+```yaml
+logDrugLoadInfo: true
+```
+
+Unter dem Punkt ``logDrugLoadComplete`` kann angepasst werden, ob die abschließende Information über das Laden von
+Drogen in der Konsole angezeigt werden soll.
+Der Standardwert ist:
+
+```yaml
+logDrugLoadComplete: true
+```
+
+Unter dem Punkt ``logDrugLoadError`` kann angepasst werden, ob die Fehlermeldungen beim Laden von Drogen in der Konsole
+angezeigt werden sollen.
+Der Standardwert ist:
+
+```yaml
+logDrugLoadError: true
+```
+
+Unter dem Punkt ``logSeedLoadInfo`` kann angepasst werden, ob die Informationen über das Laden von den Custom Pflanzen
+in der Konsole angezeigt werden sollen.
+Der Standardwert ist:
+
+```yaml
+logSeedLoadInfo: true
+```
+
+Unter dem Punkt ``logSeedLoadComplete`` kann angepasst werden, ob die abschließende Information über das Laden von den
+Custom Pflanzen in der Konsole angezeigt werden soll.
+Der Standardwert ist:
+
+```yaml
+logSeedLoadComplete: true
+```
+
+Unter dem Punkt ``logSeedLoadError`` kann angepasst werden, ob die Fehlermeldungen beim Laden von den Custom Pflanzen in
+der Konsole angezeigt werden sollen.
+Der Standardwert ist:
+
+```yaml
+logSeedLoadError: true
+```
+
+*Für Entwickler:*
+Unter dem Punkt ``debugLogg`` kann angepasst werden, ob Debug-Informationen in der Konsole angezeigt werden sollen.
+Der Standardwert ist:
+```yaml
+debugLogg: false
+```
+
+
 ***
 
 ## Texturen ändern
+
 Ändere nur die Texturen, wenn Du Ahnung von Texturenpacketen hast, ansonsten kann es zu Problemen führen
+
 ### **Labortisch**
 
 Möchtest Du die Textur des Labortisches ändern, so kannst Du dies im Texturenpacket machen.
@@ -43,11 +157,13 @@ Beachte jedoch folgende Einstellungen in der Config:
 
 Unter dem Punkt ``tableTitleArray`` kann angepasst werden, wo der Titel des Labortisches sein soll.
 
-Dabei sind die ersten zwei Werte für die Verschiebung des Unicode-Charakters zuständig, welcher das Bild des Labortisches anzeigt und die anderen zwei für die Verschiebung des eigentlichen Titels.
+Dabei sind die ersten zwei Werte für die Verschiebung des Unicode-Charakters zuständig, welcher das Bild des
+Labortisches anzeigt und die anderen zwei für die Verschiebung des eigentlichen Titels.
 Der erste Wert ist ein Multiplikator und der zweite ein Subtraktor.
 Der dritte Wert ist wieder ein Multiplikator und die vierte ein Additionswert.
 Für eine genaue Erklärung, wie die Werte verwendet werden, einfach in den JavaDocs nachschauen.
 Der Standardwert ist:
+
 ```yaml
 tableTitleArray: "-7,-4,12,-2"
 ```
@@ -55,6 +171,7 @@ tableTitleArray: "-7,-4,12,-2"
 Unter dem Punkt ``tableStates`` kann angepasst werden, was die Unicodecharaktere für den jeweiligen State sind.
 Es muss immer von 0 bis 20 gehen, da es sonst zu Problemen kommen kann
 Die Standardwerte sind:
+
 ```yaml
 tableStates:
   0: "\uF000"
@@ -82,7 +199,6 @@ tableStates:
 Die Charakters werden im Texturenpacket unter `assets/minecraft/font/default.json` definiert.
 Die Texturen sind unter `assets/minecraft/textures/font/` zu finden.
 
-
 ### **Crafter**
 
 Möchtest du die Textur des Crafters ändern, so kannst du dies im Texturenpacket machen.
@@ -90,11 +206,13 @@ Beachte jedoch folgende Einstellungen in der Config:
 
 Unter dem Punkt ``crafterTitleArray`` kann angepasst werden, wo der Titel des Crafters sein soll.
 
-Dabei sind die ersten zwei Werte für die Verschiebung des Unicode-Charakters zuständig, welcher das Bild des Labortisches anzeigt und die anderen zwei für die Verschiebung des eigentlichen Titels.
+Dabei sind die ersten zwei Werte für die Verschiebung des Unicode-Charakters zuständig, welcher das Bild des
+Labortisches anzeigt und die anderen zwei für die Verschiebung des eigentlichen Titels.
 Der erste Wert ist ein Multiplikator und der zweite ein Subtraktor.
 Der dritte Wert ist wieder ein Multiplikator und die vierte ein Additionswert.
 Für eine genaue Erklärung, wie die Werte verwendet werden, einfach in den JavaDocs nachschauen.
 Der Standardwert ist:
+
 ```yaml
 crafterTitleArray: "0,8,10,-10"
 ```
@@ -102,6 +220,7 @@ crafterTitleArray: "0,8,10,-10"
 Unter dem Punkt ``crafterStates`` kann angepasst werden, was die Unicodecharaktere für den jeweiligen State sind.
 Es muss immer von 0 bis 7 gehen, da es sonst zu Problemen kommen kann
 Die Standardwerte sind:
+
 ```yaml
 tableStates:
   0: "\uF020"
