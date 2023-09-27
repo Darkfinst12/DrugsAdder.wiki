@@ -136,10 +136,43 @@ Der Standardwert ist:
 logSeedLoadError: true
 ```
 
+Unter dem Punkt ``returnBucket`` kann angepasst werden, ob der Eimer nach dem Craften zurückgegeben werden soll.
+Der Standardwert ist:
+
+```yaml
+returnBucket: true
+```
+
+Unter dem Punkt ``returnBottle`` kann angepasst werden, ob die Flasche nach dem Craften zurückgegeben werden soll.
+Der Standardwert ist:
+
+```yaml
+returnBottle: true
+```
+
+Unter dem Punkt ``resetItemCrafting`` kann angepasst werden, ob die Items in der Werkbank in ihre ursprüngliche Version
+zurückgesetzt werden sollen.
+Der Standardwert ist:
+
+```yaml
+resetItemCrafting: true
+```
+Unter dem Punkt ``resetItemSmelting`` kann angepasst werden, ob die Items im Offen in ihre ursprüngliche Version
+zurückgesetzt werden sollen.
+Der Standardwert ist:
+
+```yaml
+resetItemSmelting: true
+```
+
+
+
 #
+
 **Für Entwickler:**
 <br>
 Unter dem Punkt ``debugLogg`` kann angepasst werden, ob Debug-Informationen in der Konsole angezeigt werden sollen.
+<br>
 Der Standardwert ist:
 
 ```yaml
@@ -171,7 +204,7 @@ tableTitleArray: "-7,-4,12,-2"
 ```
 
 Unter dem Punkt ``tableStates`` kann angepasst werden, was die Unicodecharaktere für den jeweiligen State sind.
-Es muss immer von 0 bis 20 gehen, da es sonst zu Problemen kommen kann
+Es muss immer von 0 bis 20 gehen, da es sonst zu Problemen kommen kann.
 Die Standardwerte sind:
 
 ```yaml
@@ -220,7 +253,7 @@ crafterTitleArray: "0,8,10,-10"
 ```
 
 Unter dem Punkt ``crafterStates`` kann angepasst werden, was die Unicodecharaktere für den jeweiligen State sind.
-Es muss immer von 0 bis 7 gehen, da es sonst zu Problemen kommen kann
+Es muss immer von 0 bis 7 gehen, da es sonst zu Problemen kommen kann.
 Die Standardwerte sind:
 
 ```yaml
