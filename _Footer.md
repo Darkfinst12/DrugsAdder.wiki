@@ -1,0 +1,1 @@
+[[Home](https://github.com/Darkfinst12/DrugsAdder/wiki)]
