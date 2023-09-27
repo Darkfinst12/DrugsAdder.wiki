@@ -196,8 +196,6 @@ Der Standardwert ist:
 debugLogg: false
 ```
 
-#
-
 ## **Eigene Items**
 
 Unter dem Punkt ``customItems`` können eigene Items erstellt werden. Hier ein Beispiel:
@@ -222,8 +220,6 @@ Unter dem Punkt ``customItems`` können eigene Items erstellt werden. Hier ein B
     #Beachten, dass das Modell aus dem höchsten Texturenpacket des Benutzers entnommen wird, welches diese hat.
     customModelData: 1
 ```
-
-#
 
 ## **Rezepte**
 
@@ -336,6 +332,7 @@ Unter dem Punkt ``crafter`` können Crafter rezepte erstellt werden. Hier ein Be
 ### **Offen**
 
 Unter dem Punkt ``furnace`` können Offen rezepte erstellt werden. Hier ein Beispiel:
+
 ```yaml
     #Name des Rezeptes - Dies ist die ID des Rezeptes, die NamespacedID ist dann drugsadder:RECIPE_NAME
     cocaine:
@@ -359,6 +356,7 @@ Unter dem Punkt ``furnace`` können Offen rezepte erstellt werden. Hier ein Beis
 ### **Presse**
 
 Unter dem Punkt ``press`` können Pressen rezepte erstellt werden. Hier ein Beispiel:
+
 ```yaml
     #Name des Rezeptes - Dies ist die ID des Rezeptes, die NamespacedID ist dann drugsadder:RECIPE_NAME
     cocaine_pills:
@@ -388,6 +386,7 @@ Unter dem Punkt ``press`` können Pressen rezepte erstellt werden. Hier ein Beis
 ### **Labortische**
 
 Unter dem Punkt ``table`` können Labortischrezepte erstellt werden. Hier ein Beispiel:
+
 ```yaml
     #Name des Rezeptes - Dies ist die ID des Rezeptes, die NamespacedID ist dann drugsadder:RECIPE_NAME
     mein_rezept:
