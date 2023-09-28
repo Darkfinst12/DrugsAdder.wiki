@@ -10,7 +10,7 @@ DrugsAdder ist ein Paper-Plugin zum Herstellen von Drogen
 
 ### Weitere Informationen:
 
-* [**Installation**](Installation)<br>Die Schritte die zur Installation nötig sind.
+* [**Installation**](Einrichtung)<br>Die Schritte die zur Installation nötig sind.
 
 * [**Benutzung**](Benutzung)<br>Drogen herstellen, die Strukturen bauen und mehr.
 

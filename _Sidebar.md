@@ -9,11 +9,20 @@
 
 ***
 
+###  English:
+- **[Overview](Overview)**
+- [Installation](Installation)
+- **[Usage](Usage)**
+- [Configuration](Configuration)
+- [Commands](Commands)
+- [Permissions](Permissions)
+
+***
+
 ###  Deutsch:
 - **[Übersicht](Übersicht)**
-- [Installation](Installation)
+- [Installation](Einrichtung)
 - **[Benutzung](Benutzung)**
-- [Rezepte](Rezepte)
 - [Konfiguration](Konfiguration)
 - [Befehle](Befehle)
 - [Permissions](Rechte)
