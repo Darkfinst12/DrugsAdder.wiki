@@ -22,6 +22,9 @@ Sollte dies Erfolgreich sein so sollte es standardmäßig diese Nachricht ausgeb
 Sollte das Fass nicht korrekt gebaut sein so sollte es diese Nachricht ausgeben:
 <br>
 'Dieses Fass ist nicht korrekt gebaut!'
+<br>
+![](https://i.imgur.com/ndVuw6l.png)
+![](https://i.imgur.com/4Hs1FnR.png)
 
 ## Werkbank:
 
@@ -59,6 +62,9 @@ Sollte dies Erfolgreich sein so sollte es standardmäßig diese Nachricht ausgeb
 Sollte die Presse nicht korrekt gebaut sein so sollte es diese Nachricht ausgeben:
 <br>
 'Die Presse ist nicht korrekt gebaut!'
+<br>
+![](https://i.imgur.com/t4UiaYb.png)
+![](https://imgur.com/vRRNtp8)
 
 ## Labortische:
 
@@ -74,3 +80,5 @@ Sollte dies Erfolgreich sein so sollte es standardmäßig diese Nachricht ausgeb
 Sollte der Labortisch nicht korrekt gebaut sein so sollte es diese Nachricht ausgeben:
 <br>
 'Der Labortisch ist nicht korrekt gebaut!'
+<br>
+![](https://i.imgur.com/NTF0ecW.png)
