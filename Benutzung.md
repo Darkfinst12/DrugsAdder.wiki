@@ -63,8 +63,8 @@ Sollte die Presse nicht korrekt gebaut sein so sollte es diese Nachricht ausgebe
 <br>
 'Die Presse ist nicht korrekt gebaut!'
 <br>
+![](https://i.imgur.com/vRRNtp8.png)
 ![](https://i.imgur.com/t4UiaYb.png)
-![](https://imgur.com/vRRNtp8)
 
 ## Labortische:
 
