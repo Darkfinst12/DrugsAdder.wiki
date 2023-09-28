@@ -2,10 +2,10 @@
 
 ***
 
-*[Home](Home)
-*[Source](https://github.com/Darkfinst12/DrugsAdder)
-*[Issues](https://github.com/Darkfinst12/DrugsAdder/issues)
-*[Releases](https://github.com/Darkfinst12/DrugsAdder/releases)
+- [Home](Home)
+- [Source](https://github.com/Darkfinst12/DrugsAdder)
+- [Issues](https://github.com/Darkfinst12/DrugsAdder/issues)
+- [Releases](https://github.com/Darkfinst12/DrugsAdder/releases)
 
 ***
 
