@@ -1,4 +1,4 @@
-Welche Struckturen gibt es und wie werden sie benutzt:
+Welche Struckturen gibt es und wie werden sie erstellt:
 
 * [Fass](#Fass)
 * [Werkbank](#Werkbank)
@@ -6,6 +6,7 @@ Welche Struckturen gibt es und wie werden sie benutzt:
 * [Offen](#Offen)
 * [Presse](#Presse)
 * [Labortische](#Labortische)
+* [Pflanzen](#Pflanzen)
 
 ***
 
@@ -82,3 +83,16 @@ Sollte der Labortisch nicht korrekt gebaut sein so sollte es diese Nachricht aus
 'Der Labortisch ist nicht korrekt gebaut!'
 <br>
 ![](https://i.imgur.com/NTF0ecW.png)
+
+## Pflanzen:
+
+Wenn du einen custom Samen in der Config definiert hast, nimmst du diesen und rechts klickst auf den Boden, um ihn zu
+pflanzen.
+<br>
+Sollte dies Erfolgreich sein so sollte es standardmäßig diese Nachricht ausgeben:
+<br>
+'Die Pflanze wurde erfolgreich erstellt'
+<br>
+'Die Pflanze ist keine richtige Pflanze!'
+<br>
+*Bedenke das gewisse Pflanzen nur auf bestimmten Blöcken gepflanzt werden können.*

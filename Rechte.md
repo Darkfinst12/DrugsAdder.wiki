@@ -65,6 +65,7 @@ entzogen werden. Abhängig vom Permission Plugin ist dies möglich durch:
 | drugsadder.cmd.info.recipes.press    | Infos über Press rezepte                                       |                 |
 | drugsadder.cmd.info.recipes.table    | Infos über Labortischrezepte                                   |                 |
 | drugsadder.cmd.info.recipes.crafting | Infos über Crafting rezepte                                    |                 |
+| drugsadder.cmd.info.recipes.crafter  | Infos über Crafter rezepte                                     |                 |
 | drugsadder.cmd.info.recipes.furnace  | Infos über Offen rezepte                                       |                 |
 |                                      |                                                                |                 |
 | **drugsadder.cmd.list**              | Listet alle Drogen, Rezepte oder CustomItems auf               |                 |
@@ -77,6 +78,7 @@ entzogen werden. Abhängig vom Permission Plugin ist dies möglich durch:
 | drugsadder.cmd.list.recipes.press    | Listet alle Press rezepte                                      |                 |
 | drugsadder.cmd.list.recipes.table    | Listet alle Labortischrezepte                                  |                 |
 | drugsadder.cmd.list.recipes.crafting | Listet alle Crafting rezepte                                   |                 |
+| drugsadder.cmd.list.recipes.crafter  | Listet alle Crafter rezepte                                    |                 |
 | drugsadder.cmd.list.recipes.furnace  | Listet alle Offen Rezepte                                      |                 |
 |                                      |                                                                |                 |
 | **drugsadder.cmd.player**            | Setzt die Werte eines Spielers oder von dir selbst             |                 |

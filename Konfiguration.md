@@ -8,12 +8,12 @@ Die Config.yml enthält:
     * [Crafter](#Crafter)
     * [Offen](#Offen)
     * [Presse](#Presse)
-    * [Labortische](#Labortische)
+    * [Labortische](#Labortisch)
 * [Drogen](#Drogen)
 * [Pflanzen](#Pflanzen)
 * [Texturen ändern](#Texturen-ändern)
-    * [Labortisch](#Labortisch)
-    * [Crafter](#Crafter)
+    * [Labortisch](#Labortisch-ändern)
+    * [Crafter](#Crafter-ändern)
 
 # Wichtig
 
@@ -394,7 +394,7 @@ Unter dem Punkt ``press`` können Pressen rezepte erstellt werden. Hier ein Beis
       result: 'drugsadder:cocaine_pills/1'
 ```
 
-### Labortische
+### Labortisch
 
 Unter dem Punkt ``table`` können Labortischrezepte erstellt werden. Hier ein Beispiel:
 
@@ -578,9 +578,9 @@ Dabei kann folgende Liste an Pflanzen und Seeds verwendet werden:
 
 ## Texturen ändern
 
-Ändere nur die Texturen, wenn Du Ahnung von Texturenpacketen hast, ansonsten kann es zu Problemen führen
+Ändere nur die Texturen, wenn Du Ahnung von Texturenpacketen hast, ansonsten kann es zu Problemen führen.
 
-### **Labortisch**
+### Labortisch ändern
 
 Möchtest Du die Textur des Labortisches ändern, so kannst Du dies im Texturenpacket machen.
 <br>
@@ -592,13 +592,19 @@ Dabei sind die ersten zwei Werte für die Verschiebung des Unicode-Charakters zu
 Labortisches anzeigt und die anderen zwei für die Verschiebung des eigentlichen Titels.
 Der erste Wert ist ein Multiplikator und der zweite ein Subtraktor.
 Der dritte Wert ist wieder ein Multiplikator und die vierte ein Additionswert.
-Für eine genaue Erklärung, wie die Werte verwendet werden, einfach in den JavaDocs nachschauen.
+Für eine genaue Erklärung, wie die Werte verwendet werden, einfach in den JavaDocs nachschauen oder im Quellcode.
 <br>
 Der Standardwert ist:
-
+Labortisch
 ```yaml
 tableTitleArray: "-7,-4,12,-2"
 ```
+
+Um deine änderungen zu testen, kannst du den command, in der Konsole ``drugsadder tableArray v1 v2 v3 v4`` ausführen.
+<br>
+Möchtest du einen spezifischen state testen nutze  ``drugsadder tableArray v1 v2 v3 v4 state`` in der Konsole.
+<br>
+Beachte das du einen Labortisch offen haben musst, um die änderungen zu sehen.
 
 Unter dem Punkt ``tableStates`` kann angepasst werden, was die Unicodecharaktere für den jeweiligen State sind.
 Es muss immer von 0 bis 20 gehen, da es sonst zu Problemen kommen kann.
@@ -630,11 +636,13 @@ tableStates:
 ```
 
 Die Charakters werden im Texturenpacket unter `assets/minecraft/font/default.json` definiert.
+<br>
 Die Texturen sind unter `assets/minecraft/textures/font/` zu finden.
 
-### **Crafter**
+### Crafter ändern
 
 Möchtest du die Textur des Crafters ändern, so kannst du dies im Texturenpacket machen.
+<br>
 Beachte jedoch folgende Einstellungen in der Config:
 
 Unter dem Punkt ``crafterTitleArray`` kann angepasst werden, wo der Titel des Crafters sein soll.
@@ -643,7 +651,7 @@ Dabei sind die ersten zwei Werte für die Verschiebung des Unicode-Charakters zu
 Labortisches anzeigt und die anderen zwei für die Verschiebung des eigentlichen Titels.
 Der erste Wert ist ein Multiplikator und der zweite ein Subtraktor.
 Der dritte Wert ist wieder ein Multiplikator und die vierte ein Additionswert.
-Für eine genaue Erklärung, wie die Werte verwendet werden, einfach in den JavaDocs nachschauen.
+Für eine genaue Erklärung, wie die Werte verwendet werden, einfach in den JavaDocs nachschauen oder im Quellcode.
 <br>
 Der Standardwert ist:
 
@@ -651,13 +659,19 @@ Der Standardwert ist:
 crafterTitleArray: "0,8,10,-10"
 ```
 
+Um deine änderungen zu testen, kannst du den command, in der Konsole ``drugsadder crafterArray v1 v2 v3 v4`` ausführen.
+<br>
+Möchtest du einen spezifischen state testen nutze  ``drugsadder crafterArray v1 v2 v3 v4 state`` in der Konsole.
+<br>
+Beachte das du einen Crafter offen haben musst, um die änderungen zu sehen.
+
 Unter dem Punkt ``crafterStates`` kann angepasst werden, was die Unicodecharaktere für den jeweiligen State sind.
 Es muss immer von 0 bis 7 gehen, da es sonst zu Problemen kommen kann.
 <br>
 Die Standardwerte sind:
 
 ```yaml
-tableStates:
+crafterStates:
   0: "\uF020"
   1: "\uF021"
   2: "\uF022"

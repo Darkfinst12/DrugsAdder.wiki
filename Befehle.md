@@ -8,10 +8,9 @@ Das Haupt Argument ist in **Bold** geschrieben.
 | **getCustomItem** [Item Name]                    | Du erhältst das angegebene Item, sofern es ein CustomItem ist                     |
 |                                                  |                                                                                   |
 | **info**                                         | Du erhältst Informationen über die Version und den Autor des Plugins              |
-| **info** barrel [RezeptID]                       | Informationen über das angegebene Fass rezept                                     |
 | **info** customItems [Item Name]                 | Informationen über das angegebene CustomItem                                      |
 | **info** plant                                   | Noch keine Funktion erhalten                                                      |
-| **info** drugs [Drogenname]                      | Information über die angegebene Droge                                             |
+| **info** drugs [Drogenname]                      | Information über die angegebene Droge (Abhängigkeiten)                            |
 | **info** player [Spielername]                    | Informationen über den angegebenen Spieler                                        |
 | **info** recipes all [RezeptID]                  | Informationen über das angegebene Rezept                                          |
 | **info** recipes crafter [RezeptID]              | Informationen über das angegebene Crafter rezept                                  |
