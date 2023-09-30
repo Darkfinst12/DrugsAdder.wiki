@@ -159,6 +159,15 @@ Der Standardwert ist:
 logSeedLoadError: true
 ```
 
+Unter dem Punkt ``logGeneralInfo`` kann angepasst werden, ob die allgemeinen Informationen in der Konsole angezeigt
+werden sollen.
+<br>
+Der Standardwert ist:
+
+```yaml
+logGeneralInfo: true
+```
+
 Unter dem Punkt ``returnBucket`` kann angepasst werden, ob der Eimer nach dem Craften zurückgegeben werden soll.
 <br>
 Der Standardwert ist:
@@ -596,6 +605,7 @@ Für eine genaue Erklärung, wie die Werte verwendet werden, einfach in den Java
 <br>
 Der Standardwert ist:
 Labortisch
+
 ```yaml
 tableTitleArray: "-7,-4,12,-2"
 ```

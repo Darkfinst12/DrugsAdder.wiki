@@ -149,6 +149,14 @@ The default value is:
 logSeedLoadError: true
 ```
 
+Under the point ``logGeneralInfo`` can be adjusted whether the general information should be displayed in the console.
+<br>
+The default value is:
+
+```yaml
+logGeneralInfo: true
+```
+
 Under the point ``returnBucket`` can be adjusted whether the bucket should be returned after crafting.
 <br>
 The default value is:
