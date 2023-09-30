@@ -1,6 +1,6 @@
 Welcome to the DrugsAdder wiki!
 
-### **Supported Plugins**
+### **Plugins that are currently supported**
 
 | Plugin                                                                             | Tested |
 |------------------------------------------------------------------------------------|--------|
@@ -11,8 +11,8 @@ Welcome to the DrugsAdder wiki!
 
 A list of all languages and their corresponding wiki:
 
-- German [[Deutsch](Übersicht)]
-- English[[English](Overview)]
+- [[Deutsch](Übersicht)]
+- [[English](Overview)]
 
-*Note that you can create your own language if yours is not listed here*
+*Note: You can create your own language if it is not listed here*
 
