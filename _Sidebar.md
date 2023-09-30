@@ -1,4 +1,4 @@
-### **[Home](https://github.com/DieReicheErethons/Brewery/wiki)**
+### **[Home](Home)**
 
 ***
 
