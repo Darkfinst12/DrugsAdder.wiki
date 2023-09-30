@@ -31,7 +31,13 @@ Ergebnis: 1x drugsadder:dirty_cocaine<br>
 ID: dirty_cocaine<br>
 Geformt: ja<br>
 
+Materialien:
 
+|                   |                         |                   |
+|:-----------------:|:-----------------------:|:-----------------:|
+| 1x minecraft:coal | 1x drugsadder:coca_leaf | 1x minecraft:coal |
+| 1x minecraft:coal | 1x drugsadder:coca_leaf | 1x minecraft:coal |
+| 1x minecraft:coal | 1x drugsadder:coca_leaf | 1x minecraft:coal |
 
 ***
 
