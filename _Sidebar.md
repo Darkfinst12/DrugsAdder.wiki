@@ -9,20 +9,26 @@
 
 ***
 
-###  English:
+### English:
+
 - **[Overview](Overview)**
 - [Installation](Installation)
 - **[Usage](Usage)**
+    - [Drugs](Drugs)
+    - [Recipes](Recipes)
 - [Configuration](Configuration)
 - [Commands](Commands)
 - [Permissions](Permissions)
 
 ***
 
-###  Deutsch:
+### Deutsch:
+
 - **[Übersicht](Übersicht)**
 - [Installation](Einrichtung)
 - **[Benutzung](Benutzung)**
+    - [Drogen](Drogen)
+    - [Rezepte](Rezepte)
 - [Konfiguration](Konfiguration)
 - [Befehle](Befehle)
 - [Permissions](Rechte)
