@@ -18,4 +18,4 @@ DrugsAdder ist ein Paper-Plugin zum Herstellen von Drogen
 
 * [**Befehle**](Befehle)<br>Der DrugsAdder Befehl und seine Argumente.
 
-* [**Permissions**](Permissions)<br>Rechte für Drugsadder.
+* [**Permissions**](Rechte)<br>Rechte für DrugsAdder.

@@ -14,4 +14,4 @@ DrugsAdder is a Paper-Plugin to create drugs
 * [**Usage**](Usage)<br>Make drugs, build structures and more.
 * [**Configuration**](Configuration)<br>The settings/recipes found in the Config.yml.
 * [**Commands**](Commands)<br>The DrugsAdder command and its arguments.
-* [**Permissions**](Permissions)<br>Rights for Drugsadder.
+* [**Permissions**](Permissions)<br>Rights for DrugsAdder.
