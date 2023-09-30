@@ -317,7 +317,7 @@ For an exact explanation of how the values are used, just look at the JavaDocs o
 The default value is:
 
 ```yaml
-tableTitleArray: "0,8,10,-10"
+tableTitleArray: "0,8,20,-2"
 ```
 
 To test your changes, you can use the command in the console ``drugsadder tableArray v1 v2 v3 v4``.
@@ -376,7 +376,7 @@ For an exact explanation of how the values are used, just look at the JavaDocs o
 The default value is:
 
 ```yaml
-crafterTitleArray: "0,8,10,-10"
+crafterTitleArray: "0,8,25,5"
 ```
 
 To test your changes, you can use the command in the console ``drugsadder crafterArray v1 v2 v3 v4``.
