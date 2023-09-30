@@ -10,9 +10,28 @@ Hier findest du eine übersicht über alle Rezepte, die in DrugsAdder enthalten 
 
 ## Fass
 
+### Dreckiges Kokain
+
+ID: dirty_cocaine<br>
+Dauer: 10 min<br>
+Akzeptanz (Überfällig): 5.5 min<br>
+Ergebnis: 1x drugsadder:dirty_cocaine<br>
+
+|      Material       | Anzahl | MatchType |
+|:-------------------:|:------:|:---------:|
+|   minecraft:coal    |   1    |    ALL    |
+| drugsadder:coca_lea |   1    |    ALL    |
+
 ***
 
 ## Werkbank
+
+### Dreckiges Kokain
+
+ID: dirty_cocaine<br>
+Geformt: ja<br>
+
+
 
 ***
 

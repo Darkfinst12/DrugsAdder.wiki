@@ -1,11 +1,11 @@
 Here you finde an overview of all recipes, that are available in DrugsAdder.
 
-* [**Barrel**](Barrel)<br>Recipes for the barrel.
-* [**Crafting**](Crafting)<br>Recipes for the crafting table.
-* [**Crafter**](Crafter)<br>Recipes for the crafter.
-* [**Furnace**](Furnace)<br>Recipes for the furnace.
-* [**Press**](Press)<br>Recipes for the press.
-* [**Table**](Table)<br>Recipes for the table.
+* [**Barrel**](#barrel)<br>Recipes for the barrel.
+* [**Crafting**](#crafting)<br>Recipes for the crafting table.
+* [**Crafter**](#crafter)<br>Recipes for the crafter.
+* [**Furnace**](#furnace)<br>Recipes for the furnace.
+* [**Press**](#press)<br>Recipes for the press.
+* [**Table**](#table)<br>Recipes for the table.
 
 ***
 
