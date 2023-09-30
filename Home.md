@@ -1,6 +1,6 @@
 Welcome to the DrugsAdder wiki!
 
-### **Supported Plugins**
+### **Plugins that are currently supported**
 
 | Plugin                                                                             | Tested |
 |------------------------------------------------------------------------------------|--------|
