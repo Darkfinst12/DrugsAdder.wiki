@@ -21,7 +21,7 @@ Result: 1x drugsadder:dirty_cocaine<br>
 |      Material       | Amount | MatchType |
 |:-------------------:|:------:|:---------:|
 |   minecraft:coal    |   1    |    ALL    |
-| drugsadder:coca_lea |   1    |    ALL    |
+| drugsadder:coca_lea |   4    |    ALL    |
 
 ***
 
