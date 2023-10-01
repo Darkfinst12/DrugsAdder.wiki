@@ -2,21 +2,21 @@ DrugsAdder is a Paper-Plugin to create drugs
 
 ### Features:
 
-* Create drugs which can cause addictions
+* Create drugs that can cause addictions
 * Different manufacturing processes
 * Create your own drugs with custom properties
-* Experience withdrawal when you stop taking drugs
+* Experience withdrawal effects when you stop taking drugs
 * Create your own recipes for the manufacturing of drugs
 
 ### More information:
 
-* [**Installation**](Installation)<br>The steps needed to install DrugsAdder
+* [**Installation**](Installation)<br>
 
-* [**Usage**](Usage)<br>Make drugs, build structures and more
+* [**Usage**](Usage)<br>How to build structures, make drugs and more
     * [**Drugs**](Drugs)<br>Default drugs and seeds
     * [**Recipes**](Recipes)<br>Default recipes
 
-* [**Configuration**](Configuration)<br>The settings/recipes found in the Config.yml
+* [**Configuration**](Configuration)<br>
 
 * [**Commands**](Commands)<br>DrugsAdder command and its arguments
 
