@@ -20,21 +20,21 @@ Overdose interval: 10min<br>
 
 #### Effects
 
-| Effect |  Dauer  | Level | Probability |
-|:-------|:-------:|:-----:|:-----------:|
-| Speed  | 600-700 |  1-2  |    100%     |
+| Effect | Duration | Level | Probability |
+|:-------|:--------:|:-----:|:-----------:|
+| Speed  | 600-700  |  1-2  |    100%     |
 
-*Dauer in Ticks*
+*Duration in Ticks*
 
 #### Effects-Consume
 
-| Points | Effect   |  Dauer  | Level | Probability |
-|:------:|:---------|:-------:|:-----:|:-----------:|
-|   15   | Speed    | 600-700 |  1-2  |    100%     |
-|        |          |         |       |             |
-|   30   | Weakness | 600-700 |  1-2  |     30%     |
+| Points | Effect   | Duration | Level | Probability |
+|:------:|:---------|:--------:|:-----:|:-----------:|
+|   15   | Speed    | 600-700  |  1-2  |    100%     |
+|        |          |          |       |             |
+|   30   | Weakness | 600-700  |  1-2  |     30%     |
 
-*Dauer in Ticks*
+*Duration in Ticks*
 
 #### Effects-Deprivation
 
@@ -45,7 +45,7 @@ Overdose interval: 10min<br>
 |   30   | Speed    | 600-700  |  1-2  |     30%     |
 |   30   | Slowness | 600-700  |  1-2  |     30%     |
 
-*Dauer in Ticks*
+*Duration in Ticks*
 
 #### Server-Commands
 
@@ -69,8 +69,8 @@ Message: 'You have %drug% consumed'
 ### Cocaine seeds
 
 Same: 'drugsadder:coca_seeds'<br>
-Wachstumszeit: 60sec<br>
-Einmalige Ernte: ja<br>
+Growth Time: 60sec<br>
+Onetime Harvest: yes<br>
 
 #### Allowed Tools
 
