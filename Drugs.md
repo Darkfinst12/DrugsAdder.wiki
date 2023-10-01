@@ -5,11 +5,11 @@ Here you can find a list of all default drugs and seeds.
 
 ***
 
-## Drogen
+## Drugs
 
-* [Kokain](#Kokain)
+* [Cocaine](#cocaine)
 
-### Kokain
+### Cocaine
 
 Addiction able: ja<br>
 Addiction Points: 10<br>
@@ -47,11 +47,11 @@ Overdose interval: 10min<br>
 
 *Dauer in Ticks*
 
-#### Server-Befehle
+#### Server-Commands
 
 - 'say %player% has %drug% consumed!'
 
-#### Spieler-Befehle
+#### Player-Commands
 
 - 'say I have %drug% consumed!'
 
@@ -62,26 +62,26 @@ Message: 'You have %drug% consumed'
 
 ***
 
-## Samen
+## Seeds
 
-* [Kokain samen](#Kokain-Samen)
+* [Cocaine seeds](#cocaine-seeds)
 
-### Kokain samen
+### Cocaine seeds
 
 Same: 'drugsadder:coca_seeds'<br>
 Wachstumszeit: 60sec<br>
 Einmalige Ernte: ja<br>
 
-#### Erlaubte Tools
+#### Allowed Tools
 
-|         Tool          | Schaden |
-|:---------------------:|:-------:|
-|     minecraft:air     |    0    |
-| minecraft:diamond_hoe |    1    |
+|         Tool          | Damage |
+|:---------------------:|:------:|
+|     minecraft:air     |   0    |
+| minecraft:diamond_hoe |   1    |
 
-#### Ernte
+#### Harvest
 
-|         Item          | Anzahl | Probability |
+|         Item          | Amount | Probability |
 |:---------------------:|:------:|:-----------:|
 | drugsadder:coca_leaf  |   1    |    100%     |
 | drugsadder:coca_seeds |   1    |     10%     |

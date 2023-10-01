@@ -5,6 +5,7 @@ Hier findest du eine übersicht über alle Rezepte, die in DrugsAdder enthalten 
 * [Crafter](#crafter)<br>Rezepte für den Crafter.
 * [Ofen](#ofen) <br>Rezepte für den Ofen.
 * [Presse](#presse) <br>Rezepte für die Presse.
+* [Labortisch](#labortisch) <br>Rezepte für den Tisch.
 
 ***
 
@@ -30,25 +31,103 @@ Ergebnis: 1x drugsadder:dirty_cocaine<br>
 
 ID: dirty_cocaine<br>
 Geformt: ja<br>
+Ergebnis: 3x drugsadder:dirty_cocaine<br>
 
 Materialien:
 
 |                   |                         |                   |
 |:-----------------:|:-----------------------:|:-----------------:|
-| 1x minecraft:coal | 1x drugsadder:coca_leaf | 1x minecraft:coal |
-| 1x minecraft:coal | 1x drugsadder:coca_leaf | 1x minecraft:coal |
-| 1x minecraft:coal | 1x drugsadder:coca_leaf | 1x minecraft:coal |
+| 1x minecraft:coal | 4x drugsadder:coca_leaf | 1x minecraft:coal |
+| 1x minecraft:coal | 4x drugsadder:coca_leaf | 1x minecraft:coal |
+| 1x minecraft:coal | 4x drugsadder:coca_leaf | 1x minecraft:coal |
 
 ***
 
 ## Crafter
 
+### Dreckiges Kokain
+
+ID: dirty_cocaine<br>
+Geformt: ja<br>
+Prozesszeit: 10 sec<br>
+Benötigte Spieler: 1<br>
+Ergebnis: 5x drugsadder:dirty_cocaine<br>
+
+Materialien:
+
+|     |                   |                         |                   |     |
+|:---:|:-----------------:|:-----------------------:|:-----------------:|:---:|
+|     | 1x minecraft:coal | 4x drugsadder:coca_leaf | 1x minecraft:coal |     |
+|     | 1x minecraft:coal | 4x drugsadder:coca_leaf | 1x minecraft:coal |     |
+|     | 1x minecraft:coal | 4x drugsadder:coca_leaf | 1x minecraft:coal |     |
+|     | 1x minecraft:coal | 4x drugsadder:coca_leaf | 1x minecraft:coal |     |
+|     | 1x minecraft:coal | 4x drugsadder:coca_leaf | 1x minecraft:coal |     |
+
 ***
 
 ## Ofen
+
+### Kokain
+
+ID: cocaine<br>
+Prozesszeit: 100 sec<br>
+OfenTyp: Schmelzofen<br>
+EXP: 0<br>
+Material: 1x drugsadder:dirty_cocaine<br>
+Ergebnis: 1x drugsadder:cocaine<br>
 
 ***
 
 ## Presse
 
+### Kokain pillen
+
+ID: cocaine_pills<br>
+Prozesszeit: 5 sec<br>
+Form: drugsadder:pill_mold<br>
+Verbraucht die Form: nein<br>
+Ergebnis: 6x drugsadder:cocaine_pill<br>
+
+|      Material      | Anzahl | MatchType |
+|:------------------:|:------:|:---------:|
+| drugsadder:cocaine |   5    |    ALL    |
+
+### Rote Pillen
+
+ID: red_pills<br>
+Prozesszeit: 10 sec<br>
+Form: drugsadder:pill_mold<br>
+Verbraucht die Form: nein<br>
+Ergebnis: 1x drugsadder:red_pill<br>
+
+|      Material      | Anzahl | MatchType |
+|:------------------:|:------:|:---------:|
+| drugsadder:cocaine |   2    |    ALL    |
+| minecraft:red_dye  |   1    |    ALL    |
+
+### Blaue Pillen
+
+ID: blue_pills<br>
+Prozesszeit: 10 sec<br>
+Form: drugsadder:pill_mold<br>
+Verbraucht die Form: nein<br>
+Ergebnis: 1x drugsadder:blue_pill<br>
+
+|      Material      | Anzahl | MatchType |
+|:------------------:|:------:|:---------:|
+| drugsadder:cocaine |   2    |    ALL    |
+| minecraft:blue_dye |   1    |    ALL    |
+
 ***
+
+## Labortisch
+
+### Heroin
+
+ID: heroin<br>
+Ergebnis: 1x drugsadder:heroin_syringe<br>
+
+|   |    Brennstoff     |        Material         |       Filter       | Prozesszeit |
+|:-:|:-----------------:|:-----------------------:|:------------------:|:-----------:|
+| 1 | 1x minecraft:coal | 1x drugsadder:red_pill  | 1x minecraft:paper |     20      |
+| 2 | 1x minecraft:coal | 1x drugsadder:blue_pill | 1x minecraft:paper |     20      |
