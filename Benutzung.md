@@ -1,98 +1,96 @@
 Welche Struckturen gibt es und wie werden sie erstellt:
 
-* [Fass](#Fass)
-* [Werkbank](#Werkbank)
 * [Crafter](#Crafter)
-* [Offen](#Offen)
-* [Presse](#Presse)
+* [Fass](#Fass)
 * [Labortische](#Labortische)
+* [Ofen](#Offen)
 * [Pflanzen](#Pflanzen)
+* [Presse](#Presse)
+* [Werkban](#Werkbank)k
 
-***
+---
 
 ## Fass:
 
-Ein Fass wird aus zwei Fässern, sieben fichten Falltüren und einem Schild gebaut.
-<br>
-Auf das Schild wird Fass geschrieben, um es zu registrieren.
-<br>
-Sollte dies Erfolgreich sein so sollte es standardmäßig diese Nachricht ausgeben:
-<br>
+Ein Fass wird aus zwei Fässern, sieben Fichtenfalltüren und einem Schild gebaut.
+`<br>`
+Auf das Schild wird 'Fass' geschrieben, um es zu registrieren.
+`<br>`
+Wenn das Fass korrekt gebaut wurde kommt folgende Nachricht:
+`<br>`
 'Das Fass wurde erfolgreich erstellt'
-<br>
-Sollte das Fass nicht korrekt gebaut sein so sollte es diese Nachricht ausgeben:
-<br>
+`<br>`
+Wenn das Fass **nicht** korrekt gebaut wurde, kommt folgende Nachricht:
+`<br>`
 'Dieses Fass ist nicht korrekt gebaut!'
-<br>
-![](https://i.imgur.com/ndVuw6l.png)
-![](https://i.imgur.com/4Hs1FnR.png)
+`<br>`
+![img](https://i.imgur.com/ndVuw6l.png)![img](https://i.imgur.com/4Hs1FnR.png)
 
 ## Werkbank:
 
-Einfach eine normale Werkbank
+Bei allen Werkbank Rezepten wird eine normale Minecraft Werkbank verwendet
 
 ## Crafter:
 
 Ein Crafter wird aus einer Werkbank und einem Schild gebaut.
-<br>
-Auf das Schild wird Crafter geschrieben, um es zu registrieren.
-<br>
-Sollte dies Erfolgreich sein so sollte es standardmäßig diese Nachricht ausgeben:
-<br>
+`<br>`
+Auf das Schild wird 'Crafter' geschrieben, um es zu registrieren.
+`<br>`
+Wenn der Crafter korrekt gebaut wurde, kommt folgende Nachricht:
+`<br>`
 'Der Crafter wurde erfolgreich erstellt'
-<br>
-Sollte der Crafter nicht korrekt gebaut sein so sollte es diese Nachricht ausgeben:
-<br>
+`<br>`
+Wenn der Crafter **nicht** korrekt gebaut wurde, kommt folgende Nachricht:
+`<br>`
 'Der Crafter ist nicht korrekt gebaut!'
 
-## Offen:
+## Ofen:
 
-Einfach ein normaler Offen oder ein Schmelzofen oder ein Räucherofen
+Bei allen Ofen Rezepten wird ein normaler Minecraft Ofen verwendet, zusätzlich funktionieren auch die weiteren Ofentypen
 
 ## Presse:
 
-Eine Press wird aus drei glatten quartz Treppen, einem magma Block, einem Amboss, einem Eisenblock, einem Hebel, einem
+Eine Press wird aus drei glatten Quartztreppen, einem Magma Block, einem Amboss, einem Eisenblock, einem Hebel, einem
 Piston und einem Schild gebaut.
-<br>
-Auf das Schild wird Presse geschrieben, um es zu registrieren.
-<br>
-Sollte dies Erfolgreich sein so sollte es standardmäßig diese Nachricht ausgeben:
-<br>
+`<br>`
+Auf das Schild wird 'Presse' geschrieben, um es zu registrieren.
+`<br>`
+Wenn die Presse korrekt gebaut wurde, kommt folgende Nachricht:
+`<br>`
 'Die Presse wurde erfolgreich erstellt'
-<br>
-Sollte die Presse nicht korrekt gebaut sein so sollte es diese Nachricht ausgeben:
-<br>
+`<br>`
+Wenn der Crafter **nicht** korrekt gebaut wurde, kommt folgende Nachricht:
+`<br>`
 'Die Presse ist nicht korrekt gebaut!'
-<br>
-![](https://i.imgur.com/vRRNtp8.png)
-![](https://i.imgur.com/t4UiaYb.png)
+`<br>`
+![img](https://i.imgur.com/vRRNtp8.png)![img](https://i.imgur.com/t4UiaYb.png)
 
 ## Labortische:
 
 Ein Labortisch wird aus vier glatten quartz Treppen, einer glatten quartz Stufe, einem Kessel, einer Kiste, einem
 Lagerfeuer und einem Braustand gebaut.
-<br>
+`<br>`
 Auf das Schild wird Labortisch geschrieben, um es zu registrieren.
-<br>
-Sollte dies Erfolgreich sein so sollte es standardmäßig diese Nachricht ausgeben:
-<br>
+`<br>`
+Wenn der Labortisch korrekt gebaut wurde, kommt folgende Nachricht
+`<br>`
 'Der Labortisch wurde erfolgreich erstellt'
-<br>
-Sollte der Labortisch nicht korrekt gebaut sein so sollte es diese Nachricht ausgeben:
-<br>
+`<br>`
+Wenn der Labortisch **nicht** korrekt gebaut wurde, kommt folgende Nachricht:
+`<br>`
 'Der Labortisch ist nicht korrekt gebaut!'
-<br>
-![](https://i.imgur.com/NTF0ecW.png)
+`<br>`
+![img](https://i.imgur.com/NTF0ecW.png)
 
 ## Pflanzen:
 
-Wenn du einen custom Samen in der Config definiert hast, nimmst du diesen und rechts klickst auf den Boden, um ihn zu
+Wenn du einen benutzerdefinierten Samen in der Config definiert hast, nimmst du diesen und und interagiere mit einem Rechtsklick auf den Boden, um ihn zu
 pflanzen.
-<br>
+`<br>`
 Sollte dies Erfolgreich sein so sollte es standardmäßig diese Nachricht ausgeben:
-<br>
+`<br>`
 'Die Pflanze wurde erfolgreich erstellt'
-<br>
+`<br>`
 'Die Pflanze ist keine richtige Pflanze!'
-<br>
+`<br>`
 *Bedenke das gewisse Pflanzen nur auf bestimmten Blöcken gepflanzt werden können.*
