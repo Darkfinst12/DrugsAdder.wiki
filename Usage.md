@@ -44,6 +44,10 @@ If this is successful, it should output this message by default:
 If the crafter is not built correctly, it should output this message:
 <br>
 'The crafter is not properly built'
+<br>
+To Start a Crafter process, you have to lay out your recipe and then click on the following icon:
+<br>
+![Crafter_Start_Icon](https://i.imgur.com/bTQWbBy.png)
 
 ## Furnace:
 

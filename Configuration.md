@@ -173,6 +173,8 @@ The default value is:
 returnBottle: true
 ```
 
+![Labeled_Item](https://i.imgur.com/iqVe5Fz.png) ![Crafting_OG_Item](https://i.imgur.com/4OV8U3Z.png)
+
 Under the point ``resetItemCrafting`` can be adjusted whether the items in the crafting table should be reset to their
 original version.
 <br>
@@ -190,6 +192,8 @@ The default value is:
 ```yaml
 resetItemSmelting: true
 ```
+
+![Labeled_Item](https://i.imgur.com/iqVe5Fz.png) ![Furnace_OG_Item](https://i.imgur.com/I5Kzq3T.png)
 
 **For developers:**
 <br>

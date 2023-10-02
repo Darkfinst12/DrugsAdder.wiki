@@ -41,6 +41,8 @@ Materialien:
 | 1x minecraft:coal | 4x drugsadder:coca_leaf | 1x minecraft:coal |
 | 1x minecraft:coal | 4x drugsadder:coca_leaf | 1x minecraft:coal |
 
+![Crafting_Dirty_Cocaine](https://i.imgur.com/x6Fvf7O.png)
+
 ***
 
 ## Crafter
@@ -62,6 +64,8 @@ Materialien:
 |     | 1x minecraft:coal | 4x drugsadder:coca_leaf | 1x minecraft:coal |     |
 |     | 1x minecraft:coal | 4x drugsadder:coca_leaf | 1x minecraft:coal |     |
 |     | 1x minecraft:coal | 4x drugsadder:coca_leaf | 1x minecraft:coal |     |
+
+![Crafter_Dirty_Cocaine](https://i.imgur.com/LbTJtMD.png)
 
 ***
 
