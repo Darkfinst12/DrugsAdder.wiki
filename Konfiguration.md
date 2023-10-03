@@ -3,25 +3,24 @@ Die Config.yml enthält:
 * [Einstellungen](#Einstellungen)
 * [Eigene Items](#Eigene-Items)
 * [Rezepte](#Rezepte)
-    * [Fass](#Fass)
-    * [Werkbank](#Werkbank)
-    * [Crafter](#Crafter)
-    * [Offen](#Offen)
-    * [Presse](#Presse)
-    * [Labortische](#Labortisch)
+  * [Fass](#Fass)
+  * [Werkbank](#Werkbank)
+  * [Crafter](#Crafter)
+  * [Offen](#Offen)
+  * [Presse](#Presse)
+  * [Labortische](#Labortisch)
 * [Drogen](#Drogen)
 * [Pflanzen](#Pflanzen)
 * [Texturen ändern](#Texturen-ändern)
-    * [Labortisch](#Labortisch-ändern)
-    * [Crafter](#Crafter-ändern)
+  * [Labortisch](#Labortisch-ändern)
+  * [Crafter](#Crafter-ändern)
 
 # Wichtig
 
 **Im Ordner configs/de/ gibt es eine deutsche config. Beim ersten Benutzen sollte die generierte config mit der
 deutschen ersetzt werden, damit alle Funktionen für die Sprache richtig funktionieren.**
 
-***
-
+---
 
 Die config kann frei editiert und nach Belieben angepasst werden. Die Änderungen werden nach Ausführen des Befehls '
 drugsadder reload' oder nach eines Serverrestart übernommen.
@@ -35,7 +34,7 @@ zu erstellen.
 
 Unter dem Punkt ``language`` kann die Sprach des Plugins verändert werden. Hierbei ist der angegebene Name der Datei,
 welche im Ordner `languages/` zu finden ist.
-<br>
+`<br>`
 Für die deutsche Sprache:
 
 ```yaml
@@ -44,7 +43,7 @@ language: de
 
 Unter dem Punkt ``loadDataAsync`` kann angepasst werden, ob die Daten des Plugins Synchron oder Asynchron geladen werden
 sollen.
-<br>
+`<br>`
 Der Standardwert ist:
 
 ```yaml
@@ -53,7 +52,7 @@ loadDataAsync: true
 
 Unter dem Punkt ``logCustomItemLoadInfo`` kann angepasst werden, ob die Informationen über das Laden von CustomItems in
 der Konsole angezeigt werden sollen.
-<br>
+`<br>`
 Der Standardwert ist:
 
 ```yaml
@@ -62,7 +61,7 @@ logCustomItemLoadInfo: true
 
 Unter dem Punkt ``logCustomItemLoadComplete`` kann angepasst werden, ob die abschließende Information über das Laden von
 CustomItems in der Konsole angezeigt werden soll.
-<br>
+`<br>`
 Der Standardwert ist:
 
 ```yaml
@@ -71,7 +70,7 @@ logCustomItemLoadComplete: true
 
 Unter dem Punkt ``logCustomItemLoadError`` kann angepasst werden, ob die Fehlermeldungen beim Laden von CustomItems in
 der Konsole angezeigt werden sollen.
-<br>
+`<br>`
 Der Standardwert ist:
 
 ```yaml
@@ -80,7 +79,7 @@ logCustomItemLoadComplete: true
 
 Unter dem Punkt ``logRecipeLoadInfo`` kann angepasst werden, ob die Informationen über das Laden von Rezepten in der
 Konsole angezeigt werden sollen.
-<br>
+`<br>`
 Der Standardwert ist:
 
 ```yaml
@@ -89,7 +88,7 @@ logRecipeLoadInfo: true
 
 Unter dem Punkt ``logRecipeLoadComplete`` kann angepasst werden, ob die abschließende Information über das Laden von
 Rezepten in der Konsole angezeigt werden soll.
-<br>
+`<br>`
 Der Standardwert ist:
 
 ```yaml
@@ -98,7 +97,7 @@ logRecipeLoadComplete: true
 
 Unter dem Punkt ``logRecipeLoadError`` kann angepasst werden, ob die Fehlermeldungen beim Laden von Rezepten in der
 Konsole angezeigt werden sollen.
-<br>
+`<br>`
 Der Standardwert ist:
 
 ```yaml
@@ -107,7 +106,7 @@ logRecipeLoadError: true
 
 Unter dem Punkt ``logDrugLoadInfo`` kann angepasst werden, ob die Informationen über das Laden von Drogen in der Konsole
 angezeigt werden sollen.
-<br>
+`<br>`
 Der Standardwert ist:
 
 ```yaml
@@ -116,7 +115,7 @@ logDrugLoadInfo: true
 
 Unter dem Punkt ``logDrugLoadComplete`` kann angepasst werden, ob die abschließende Information über das Laden von
 Drogen in der Konsole angezeigt werden soll.
-<br>
+`<br>`
 Der Standardwert ist:
 
 ```yaml
@@ -125,7 +124,7 @@ logDrugLoadComplete: true
 
 Unter dem Punkt ``logDrugLoadError`` kann angepasst werden, ob die Fehlermeldungen beim Laden von Drogen in der Konsole
 angezeigt werden sollen.
-<br>
+`<br>`
 Der Standardwert ist:
 
 ```yaml
@@ -134,7 +133,7 @@ logDrugLoadError: true
 
 Unter dem Punkt ``logSeedLoadInfo`` kann angepasst werden, ob die Informationen über das Laden von den Custom Pflanzen
 in der Konsole angezeigt werden sollen.
-<br>
+`<br>`
 Der Standardwert ist:
 
 ```yaml
@@ -143,7 +142,7 @@ logSeedLoadInfo: true
 
 Unter dem Punkt ``logSeedLoadComplete`` kann angepasst werden, ob die abschließende Information über das Laden von den
 Custom Pflanzen in der Konsole angezeigt werden soll.
-<br>
+`<br>`
 Der Standardwert ist:
 
 ```yaml
@@ -152,7 +151,7 @@ logSeedLoadComplete: true
 
 Unter dem Punkt ``logSeedLoadError`` kann angepasst werden, ob die Fehlermeldungen beim Laden von den Custom Pflanzen in
 der Konsole angezeigt werden sollen.
-<br>
+`<br>`
 Der Standardwert ist:
 
 ```yaml
@@ -161,7 +160,7 @@ logSeedLoadError: true
 
 Unter dem Punkt ``logGeneralInfo`` kann angepasst werden, ob die allgemeinen Informationen in der Konsole angezeigt
 werden sollen.
-<br>
+`<br>`
 Der Standardwert ist:
 
 ```yaml
@@ -169,7 +168,7 @@ logGeneralInfo: true
 ```
 
 Unter dem Punkt ``returnBucket`` kann angepasst werden, ob der Eimer nach dem Craften zurückgegeben werden soll.
-<br>
+`<br>`
 Der Standardwert ist:
 
 ```yaml
@@ -177,7 +176,7 @@ returnBucket: true
 ```
 
 Unter dem Punkt ``returnBottle`` kann angepasst werden, ob die Flasche nach dem Craften zurückgegeben werden soll.
-<br>
+`<br>`
 Der Standardwert ist:
 
 ```yaml
@@ -186,7 +185,7 @@ returnBottle: true
 
 Unter dem Punkt ``resetItemCrafting`` kann angepasst werden, ob die Items in der Werkbank in ihre ursprüngliche Version
 zurückgesetzt werden sollen.
-<br>
+`<br>`
 Der Standardwert ist:
 
 ```yaml
@@ -195,7 +194,7 @@ resetItemCrafting: true
 
 Unter dem Punkt ``resetItemSmelting`` kann angepasst werden, ob die Items im Offen in ihre ursprüngliche Version
 zurückgesetzt werden sollen.
-<br>
+`<br>`
 Der Standardwert ist:
 
 ```yaml
@@ -203,16 +202,16 @@ resetItemSmelting: true
 ```
 
 **Für Entwickler:**
-<br>
+`<br>`
 Unter dem Punkt ``debugLogg`` kann angepasst werden, ob Debug-Informationen in der Konsole angezeigt werden sollen.
-<br>
+`<br>`
 Der Standardwert ist:
 
 ```yaml
 debugLogg: false
 ```
 
-***
+---
 
 ## Eigene Items
 
@@ -239,7 +238,7 @@ Unter dem Punkt ``customItems`` können eigene Items erstellt werden. Hier ein B
     customModelData: 3
 ```
 
-***
+---
 
 ## Rezepte
 
@@ -473,7 +472,7 @@ Unter dem Punkt ``table`` können Labortischrezepte erstellt werden. Hier ein Be
       result: 'drugsadder:heroin_syringe/1'
 ```
 
-***
+---
 
 ## Drogen
 
@@ -556,7 +555,11 @@ Unter dem Punkt ``drugs`` können eigene Drogen erstellt werden. Hier ein Beispi
      consumeTitle: 'Du has %drug% konsumiert'
 ```
 
-***
+Anmerkung: 
+
+Wenn bei einem ItemsAdder Items ein Event Cooldown verwendet wird, wird dies ignoriert. Dies trifft nicht auf die Haltbarkeit von einem Custom Item zu.
+
+---
 
 ## Pflanzen
 
@@ -612,7 +615,7 @@ Dabei kann folgende Liste an Pflanzen und Seeds verwendet werden:
 * Alle Korallen
 * Alle Pilze
 
-***
+---
 
 ## Texturen ändern
 
@@ -621,7 +624,7 @@ Dabei kann folgende Liste an Pflanzen und Seeds verwendet werden:
 ### Labortisch ändern
 
 Möchtest Du die Textur des Labortisches ändern, so kannst Du dies im Texturenpacket machen.
-<br>
+`<br>`
 Beachte jedoch folgende Einstellungen in der Config:
 
 Unter dem Punkt ``tableTitleArray`` kann angepasst werden, wo der Titel des Labortisches sein soll.
@@ -631,7 +634,7 @@ Labortisches anzeigt und die anderen zwei für die Verschiebung des eigentlichen
 Der erste Wert ist ein Multiplikator und der zweite ein Subtraktor.
 Der dritte Wert ist wieder ein Multiplikator und die vierte ein Additionswert.
 Für eine genaue Erklärung, wie die Werte verwendet werden, einfach in den JavaDocs nachschauen oder im Quellcode.
-<br>
+`<br>`
 Der Standardwert ist:
 Labortisch
 
@@ -640,14 +643,14 @@ tableTitleArray: "-7,-4,12,-2"
 ```
 
 Um deine änderungen zu testen, kannst du den command, in der Konsole ``drugsadder tableArray v1 v2 v3 v4`` ausführen.
-<br>
+`<br>`
 Möchtest du einen spezifischen state testen nutze  ``drugsadder tableArray v1 v2 v3 v4 state`` in der Konsole.
-<br>
+`<br>`
 Beachte das du einen Labortisch offen haben musst, um die änderungen zu sehen.
 
 Unter dem Punkt ``tableStates`` kann angepasst werden, was die Unicodecharaktere für den jeweiligen State sind.
 Es muss immer von 0 bis 20 gehen, da es sonst zu Problemen kommen kann.
-<br>
+`<br>`
 Die Standardwerte sind:
 
 ```yaml
@@ -675,13 +678,13 @@ tableStates:
 ```
 
 Die Charakters werden im Texturenpacket unter `assets/minecraft/font/default.json` definiert.
-<br>
+`<br>`
 Die Texturen sind unter `assets/minecraft/textures/font/` zu finden.
 
 ### Crafter ändern
 
 Möchtest du die Textur des Crafters ändern, so kannst du dies im Texturenpacket machen.
-<br>
+`<br>`
 Beachte jedoch folgende Einstellungen in der Config:
 
 Unter dem Punkt ``crafterTitleArray`` kann angepasst werden, wo der Titel des Crafters sein soll.
@@ -691,7 +694,7 @@ Labortisches anzeigt und die anderen zwei für die Verschiebung des eigentlichen
 Der erste Wert ist ein Multiplikator und der zweite ein Subtraktor.
 Der dritte Wert ist wieder ein Multiplikator und die vierte ein Additionswert.
 Für eine genaue Erklärung, wie die Werte verwendet werden, einfach in den JavaDocs nachschauen oder im Quellcode.
-<br>
+`<br>`
 Der Standardwert ist:
 
 ```yaml
@@ -699,14 +702,14 @@ crafterTitleArray: "0,8,10,-10"
 ```
 
 Um deine änderungen zu testen, kannst du den command, in der Konsole ``drugsadder crafterArray v1 v2 v3 v4`` ausführen.
-<br>
+`<br>`
 Möchtest du einen spezifischen state testen nutze  ``drugsadder crafterArray v1 v2 v3 v4 state`` in der Konsole.
-<br>
+`<br>`
 Beachte das du einen Crafter offen haben musst, um die änderungen zu sehen.
 
 Unter dem Punkt ``crafterStates`` kann angepasst werden, was die Unicodecharaktere für den jeweiligen State sind.
 Es muss immer von 0 bis 7 gehen, da es sonst zu Problemen kommen kann.
-<br>
+`<br>`
 Die Standardwerte sind:
 
 ```yaml
@@ -722,7 +725,5 @@ crafterStates:
 ```
 
 Die Charakters werden im Texturenpacket unter `assets/minecraft/font/default.json` definiert.
-<br>
+`<br>`
 Die Texturen sind unter `assets/minecraft/textures/font/` zu finden.
-
-
