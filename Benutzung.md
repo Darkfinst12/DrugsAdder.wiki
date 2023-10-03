@@ -68,6 +68,9 @@ Wenn der Crafter **nicht** korrekt gebaut wurde, kommt folgende Nachricht:
 'Die Presse ist nicht korrekt gebaut!'
 <br>
 ![img](https://i.imgur.com/vRRNtp8.png)![img](https://i.imgur.com/t4UiaYb.png)
+<br>
+Um einen Pressen-Prozess zu starten, musst du deine Items auf den Amboss werfen und dann auf den Hebel oder den Piston
+rechts klicken.
 
 ## Labortische:
 
@@ -85,10 +88,16 @@ Wenn der Labortisch **nicht** korrekt gebaut wurde, kommt folgende Nachricht:
 'Der Labortisch ist nicht korrekt gebaut!'
 <br>
 ![img](https://i.imgur.com/NTF0ecW.png)
+<br>
+Um einen Labortisch-Prozess zu starten, musst du dein Rezept auslegen und dann kicke auf das Feuerzeug.
+<br>
+Um einen Labortisch-Prozess zu beenden, musst du auf folgendes Icon klicken:
+<br>
+![Table_Finish_Process](https://i.imgur.com/yrVOA6E.png)
 
 ## Pflanzen:
 
-Wenn du einen benutzerdefinierten Samen in der Config definiert hast, nimmst du diesen und und interagiere mit einem
+Wenn du einen benutzerdefinierten Samen in der Config definiert hast, nimmst du diesen und interagiere mit einem
 Rechtsklick auf den Boden, um ihn zu
 pflanzen.
 <br>
