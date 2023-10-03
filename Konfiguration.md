@@ -192,6 +192,8 @@ Der Standardwert ist:
 resetItemCrafting: true
 ```
 
+![Labeled_Item](https://i.imgur.com/iqVe5Fz.png) ![Crafting_OG_Item](https://i.imgur.com/4OV8U3Z.png)
+
 Unter dem Punkt ``resetItemSmelting`` kann angepasst werden, ob die Items im Offen in ihre ursprüngliche Version
 zurückgesetzt werden sollen.
 `<br>`
@@ -200,6 +202,8 @@ Der Standardwert ist:
 ```yaml
 resetItemSmelting: true
 ```
+
+![Labeled_Item](https://i.imgur.com/iqVe5Fz.png) ![Furnace_OG_Item](https://i.imgur.com/I5Kzq3T.png)
 
 **Für Entwickler:**
 `<br>`

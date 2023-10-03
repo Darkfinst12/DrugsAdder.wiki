@@ -41,6 +41,8 @@ Materialien:
 | 1x minecraft:coal | 4x drugsadder:coca_leaf | 1x minecraft:coal |
 | 1x minecraft:coal | 4x drugsadder:coca_leaf | 1x minecraft:coal |
 
+![Crafting_Dirty_Cocaine](https://i.imgur.com/x6Fvf7O.png)
+
 ***
 
 ## Crafter
@@ -63,6 +65,8 @@ Materialien:
 |     | 1x minecraft:coal | 4x drugsadder:coca_leaf | 1x minecraft:coal |     |
 |     | 1x minecraft:coal | 4x drugsadder:coca_leaf | 1x minecraft:coal |     |
 
+![Crafter_Dirty_Cocaine](https://i.imgur.com/LbTJtMD.png)
+
 ***
 
 ## Ofen
@@ -75,6 +79,8 @@ OfenTyp: Schmelzofen<br>
 EXP: 0<br>
 Material: 1x drugsadder:dirty_cocaine<br>
 Ergebnis: 1x drugsadder:cocaine<br>
+
+![Oven_Cocaine](https://i.imgur.com/AQrHlWF.png)
 
 ***
 
@@ -92,6 +98,8 @@ Ergebnis: 6x drugsadder:cocaine_pill<br>
 |:------------------:|:------:|:---------:|
 | drugsadder:cocaine |   5    |    ALL    |
 
+![Press_Cocaine_Pill](https://i.imgur.com/bc2iB7A.png)
+
 ### Rote Pillen
 
 ID: red_pills<br>
@@ -104,6 +112,8 @@ Ergebnis: 1x drugsadder:red_pill<br>
 |:------------------:|:------:|:---------:|
 | drugsadder:cocaine |   2    |    ALL    |
 | minecraft:red_dye  |   1    |    ALL    |
+
+![Press_Red_Pill](https://i.imgur.com/M0ZBGbU.png)
 
 ### Blaue Pillen
 
@@ -118,6 +128,8 @@ Ergebnis: 1x drugsadder:blue_pill<br>
 | drugsadder:cocaine |   2    |    ALL    |
 | minecraft:blue_dye |   1    |    ALL    |
 
+![Press_Blue_Pill](https://i.imgur.com/Oo2rQ7s.png)
+
 ***
 
 ## Labortisch
@@ -131,3 +143,5 @@ Ergebnis: 1x drugsadder:heroin_syringe<br>
 |:-:|:-----------------:|:-----------------------:|:------------------:|:-----------:|
 | 1 | 1x minecraft:coal | 1x drugsadder:red_pill  | 1x minecraft:paper |     20      |
 | 2 | 1x minecraft:coal | 1x drugsadder:blue_pill | 1x minecraft:paper |     20      |
+
+![Table_Heroin](https://i.imgur.com/fFB10Hs.png)

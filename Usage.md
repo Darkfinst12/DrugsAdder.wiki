@@ -44,6 +44,10 @@ If this is successful, it should output this message by default:
 If the crafter is not built correctly, it should output this message:
 <br>
 'The crafter is not properly built'
+<br>
+To Start a Crafter process, you have to lay out your recipe and then click on the following icon:
+<br>
+![Crafter_Start_Icon](https://i.imgur.com/bTQWbBy.png)
 
 ## Furnace:
 
@@ -64,6 +68,8 @@ If the press is not built correctly, it should output this message:
 'The press is not properly built'
 ![](https://i.imgur.com/vRRNtp8.png)
 ![](https://i.imgur.com/t4UiaYb.png)
+<br>
+To Start a Press process, you have to drop your Items on to the Anvil and then right-click on the Piston or lever.
 
 ## Table:
 
@@ -81,6 +87,12 @@ If the table is not built correctly, it should output this message:
 'The table is not properly built'
 <br>
 ![](https://i.imgur.com/NTF0ecW.png)
+<br>
+To start a table process, you have to lay out your recipe and then click on the lighter.
+<br>
+To finish the process, you have to click on the following icon:
+<br>
+![Table_Finish_Process](https://i.imgur.com/yrVOA6E.png)
 
 ## Plant:
 
