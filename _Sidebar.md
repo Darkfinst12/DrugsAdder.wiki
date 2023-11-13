@@ -31,4 +31,4 @@
     - [Rezepte](Rezepte)
 - [Konfiguration](Konfiguration)
 - [Befehle](Befehle)
-- [Permissions](Rechte)
+- [Rechte](Rechte)
