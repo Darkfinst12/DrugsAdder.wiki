@@ -1,36 +1,176 @@
-There is only one command and that is '/drugsadder' or its alias '/da'. The rest is controlled by its arguments.
-The main argument is written in **Bold**.
+There is only one command and that is `/drugsadder` or its alias `/da`.
+The command is designed for managers and administrators of the server.
 
-| Argument                                         | Description                                                            | 
-|--------------------------------------------------|------------------------------------------------------------------------|
-| **consume**  [Drug Name] (Player Name)           | Consumes the given drug for your self or for the given player          |
-|                                                  |                                                                        |
-| **getCustomItem** [Item Name]                    | Your receive the CustomItem of the given name if it is a CustomItem    |
-|                                                  |                                                                        |
-| **info**                                         | You receive information about the version and the author of the plugin |
-| **info** customItems [Item Name]                 | Information about the given CustomItem                                 |
-| **info** plant                                   | *No function at the moment*                                            |
-| **info** drugs [Drug Name]                       | Information about the given drug                                       |
-| **info** player [Player Name]                    | Information about the given player (addictions)                        |
-| **info** recipes all [RecipeID]                  | Information about the given recipe                                     |
-| **info** recipes crafter [RecipeID]              | Information about the given crafter recipe                             |
-| **info** recipes crafting [RecipeID]             | Information about the given crafting recipe                            |
-| **info** recipes barrel [RecipeID]               | Information about the given barrel recipe                              |
-| **info** recipes furnace [RecipeID]              | Information about the given furnace recipe                             |
-| **info** recipes press [RecipeID]                | Information about the given press recipe                               |
-| **info** recipes table [RecipeID]                | Information about the given table recipe                               |
-|                                                  |                                                                        |
-| **list** customItems                             | Lists all CustomItem IDS created by DrugsAdder                         |
-| **list** drugs                                   | Lists all drug IDs created by DrugsAdder                               |
-| **list** recipes all                             | Lists all recipe IDs created by DrugsAdder                             |
-| **list** recipes crafter                         | Lists all crafter recipe IDs created by DrugsAdder                     |
-| **list** recipes crafting                        | Lists all crafting recipe IDs created by DrugsAdder                    |
-| **list** recipes barrel                          | Lists all barrel recipe IDs created by DrugsAdder                      |
-| **list** recipes furnace                         | Lists all furnace recipe IDs created by DrugsAdder                     |
-| **list** recipes press                           | Lists all press recipe IDs created by DrugsAdder                       |
-| **list** recipes table                           | Lists all table recipe IDs created by DrugsAdder                       |
-|                                                  |                                                                        |
-| **player** [Player Name] set [Drug Name] [Value] | Sets the addictionPoints for the given drug to the given value         |
-| **player** [Player Name] clear [Drug Name]       | Removes the given drug from the players addictions                     |
-|                                                  |                                                                        |
-| **reload**                                       | Reloads the configuration                                              |
+* [Give](#give)
+    * [CustomItems](#customitems)
+    * [Plants](#plants)
+    * [Drugs](#drugs)
+* [Info](#info)
+    * [Plugin](#plugin)
+    * [CustomItems](#customitems-1)
+    * [Plants](#plants-1)
+    * [Drugs](#drugs-1)
+    * [Recipes](#recipes)
+* [List](#list)
+    * [CustomItems](#customitems-2)
+    * [Plants](#plants-2)
+    * [Drugs](#drugs-2)
+    * [Recipes](#recipes-1)
+* [Player](#player)
+    * [Set](#set)
+    * [Get](#get)
+    * [Clear](#clear)
+    * [Remove](#remove)
+* [Reload](#reload)
+
+---
+
+# Give
+
+The give argument allows you to get custom items, plants and drugs.
+
+## CustomItems
+
+To get a custom item, you have to execute the command `/drugsadder give customItem [CustomItem ID]`.
+<br>
+Permission: `drugsadder.cmd.give.customItems`
+
+## Plants
+
+To get a plant (the seed to plant it), you have to execute the command `/drugsadder give plant [Plant ID]`.
+<br>
+Permission: `drugsadder.cmd.give.plants`
+
+## Drugs
+
+To get a drug, you have to execute the command `/drugsadder give drugs [Drug ID]`.
+<br>
+Permission: `drugsadder.cmd.give.drugs`
+
+---
+
+# Info
+
+The info argument allows you to get information about the plugin, customItems, plants, drugs, players and recipes.
+
+## Plugin
+
+To get information about the plugin, you have to execute the command `/drugsadder info plugin`.
+<br>
+Permission: `drugsadder.cmd.info.plugin`
+
+## CustomItems
+
+To get information about a custom item, you have to execute the command `/drugsadder info customItems [CustomItem ID]`.
+<br>
+Permission: `drugsadder.cmd.info.customItems`
+
+## Plants
+
+To get information about a plant, you have to execute the command `/drugsadder info plant [Plant ID]`.
+<br>
+Permission: `drugsadder.cmd.info.plants`
+
+## Drugs
+
+To get information about a drug, you have to execute the command `/drugsadder info drugs [Drug ID]`.
+<br>
+Permission: `drugsadder.cmd.info.drugs`
+
+## Recipes
+
+To get information about a recipe, you have to execute the command `/drugsadder info recipes [Recipe Type] [Recipe ID]`.
+<br>
+There are the following recipe types:
+
+* all
+* crafter
+* crafting
+* barrel
+* oven
+* press
+* table
+
+Therefore, the Permission is `drugsadder.cmd.info.recipes.[Recipe Type]`.
+
+---
+
+# List
+
+The list argument allows you to get a list of custom items, plants, drugs and recipes.
+
+## CustomItems
+
+To get a list of custom items, you have to execute the command `/drugsadder list customItems`.
+<br>
+Permission: `drugsadder.cmd.list.customItems`
+
+## Plants
+
+To get a list of plants, you have to execute the command `/drugsadder list plants`.
+<br>
+Permission: `drugsadder.cmd.list.plants`
+
+## Drugs
+
+To get a list of drugs, you have to execute the command `/drugsadder list drugs`.
+<br>
+Permission: `drugsadder.cmd.list.drugs`
+
+## Recipes
+
+To get a list of recipes, you have to execute the command `/drugsadder list recipes`.
+<br>
+There are the following recipe types:
+
+* all
+* crafter
+* crafting
+* barrel
+* oven
+* press
+* table
+
+Therefore, the Permission is `drugsadder.cmd.list.recipes.[Recipe Type]`.
+
+---
+
+# Player
+
+The player argument allows you to set, get, clear and remove the drugs of a player.
+
+## Set
+
+To set the drugs of a player, you have to execute the command `/drugsadder player [Player Name] set [Drug ID] [Value]`.
+<br>
+Permission: `drugsadder.cmd.player.set`
+
+## Get
+
+To get the drugs of a player, you have to execute the command `/drugsadder player [Player Name] get [Drug ID]`.
+<br>
+Permission: `drugsadder.cmd.player.get`
+
+## Clear
+
+To clear the drugs of a player, you have to execute the command `/drugsadder player [Player Name] clear`.
+<br>
+Permission: `drugsadder.cmd.player.clear`
+
+## Remove
+
+To remove the drugs of a player, you have to execute the command `/drugsadder player [Player Name] remove [Drug ID]`.
+<br>
+Permission: `drugsadder.cmd.player.remove`
+
+---
+
+# Reload
+
+The reload argument allows you to reload the plugin.
+This is useful if you have changed something in the configuration
+or language file and want to apply the changes, without restarting the server.
+<br>
+To reload the plugin, you have to execute the command `/drugsadder reload`.
+<br>
+Permission: `drugsadder.cmd.reload`

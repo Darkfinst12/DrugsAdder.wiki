@@ -1,4 +1,4 @@
-Mit `/drugsadder` oder sein Alias `/da` kann DrugsAdder gesteuert werden.
+Es gibt nur einen Befehl, welcher `/drugsadder` lautet oder sein Alias `/da`.
 Der Befehl ist für Manager und Administratorren des servers designt.
 
 * [Geben](#geben)
@@ -86,15 +86,14 @@ Um Informationen über ein Rezept zu erhalten, musst du den Befehl `/drugsadder 
 ausführen.
 <br>
 Es gibt folgende Rezept Typen:
-<ul>
-    <li>alle</li>
-    <li>crafter</li>
-    <li>crafting</li>
-    <li>fass</li>
-    <li>offen</li>
-    <li>presse</li>
-    <li>tisch</li>
-</ul>
+
+* alle
+* crafter
+* crafting
+* fass
+* offen
+* presse
+* tisch
 
 Daher ergibt sich folgende Berechtigung: `drugsadder.cmd.info.recipes.[Rezept Typ]`
 
@@ -127,15 +126,14 @@ Berechtigung: `drugsadder.cmd.list.drugs`
 Um eine Liste von Rezepten zu erhalten, musst du den Befehl `/drugsadder liste rezepte [Rezept Typ]` ausführen.
 <br>
 Es gibt folgende Rezept Typen:
-<ul>
-    <li>alle</li>
-    <li>crafter</li>
-    <li>crafting</li>
-    <li>fass</li>
-    <li>offen</li>
-    <li>presse</li>
-    <li>tisch</li>
-</ul>
+
+* alle
+* crafter
+* crafting
+* fass
+* offen
+* presse
+* tisch
 
 Daher ergibt sich folgende Berechtigung: `drugsadder.cmd.list.recipes.[Rezept Typ]`
 
