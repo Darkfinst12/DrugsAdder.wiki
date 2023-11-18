@@ -3,16 +3,16 @@ Die Config.yml contains:
 * [Settings](#Settings)
 * [CustomItems](#CustomItems)
 * [Recipes](#Recipes)
-  * [Barrel](#Barrel)
-  * [Crafting](#Crafting)
-  * [Furnace](#Furnace)
-  * [Press](#Press)
-  * [Table](#Table)
+    * [Barrel](#Barrel)
+    * [Crafting](#Crafting)
+    * [Furnace](#Furnace)
+    * [Press](#Press)
+    * [Table](#Table)
 * [Drugs](#Drugs)
 * [Plants](#Plants)
 * [Texture change](#Texture-change)
-  * [Table](#Table-change)
-  * [Crafter](#Crafter-change)
+    * [Table](#Table-change)
+    * [Crafter](#Crafter-change)
 
 It can be freely edited at will. The changes will be applied after the command 'drugsadder reload' or after a server
 restart.
@@ -212,25 +212,28 @@ debugLogg: false
 Under the point ``customItems`` you can create own Items. Here is an example:
 
 ```yaml
-  #Name of the Item - This is the ID of the Item, the NamespacedID is then drugsadder:ITEMNAME
+  #Name of the Item – This is the ID of the Item, the NamespacedID is then drugsadder:ITEMNAME
   cocaine:
     #Displayname of the Item
-    #You can also use color codes with '&' - Example: '&7This is a Name'
-    #You can also use Unicode Characters - Example: '\uE000'
+    #You can also use color codes – Example: '<dark_red>This is a Name</dark_red>'
+    #You can also use Unicode Characters – Example: '\uE000'
     #But note that if your Name is too long it will be cut off from Minecraft and you will not see the full Name
-    name: '&fCocaine'
-    #Material of the Item - Only items from Minecraft are allowed here
+    name: '<white>Cocaine</white>'
+    #Material of the Item – Only items from Minecraft are allowed here
     material: 'apple'
-    #Lore of the Item - You can add as many lines as you want just add a '-' before the line
-    #You can also use color codes with '&' - Example: '&7This is a Lore'
-    #You can also use Unicode Characters - Example: '\uE000'
+    #Lore of the Item – You can add as many lines as you want just add a '–' before the line
+    #You can also use color codes – Example: '<dark_red>This is a Lore</dark_red>'
+    #For more Information about color codes check the Wiki
+    #You can also use Unicode Characters – Example: '\uE000'
     #But note that if your Lore is too long it will be cut off from Minecraft and you will not see the full Lore
     lore:
-      - '&7Some nice clean Cocaine'
+      - '<gray>Some nice clean Cocaine</gray>'
     #CustomModelData of the Item
     #Note the Model will be taken from the Users highest Resourcepack, wich contains the Model
     customModelData: 3
 ```
+
+_DrugsAdder uses MiniMessage for text color and style. Here is a [link](https://webui.advntr.dev/) to create these_
 
 ---
 
@@ -533,7 +536,6 @@ Under the point ``drugs`` you can create own drugs. Here is an example:
       - 'PotionEffect{type=SPEED, minDuration=600, maxDuration=700, minLevel=1, maxLevel=2, probability=100, particles=true, icon=true}'
     #The Commands that are executed when the Drug is consumed - You can add as many as you want
     #You can use the following Placeholders: %player%, %drug%
-    #You can also use color codes with '&' in your Command lines - Example: '&7This is a Command'
     #You can also use Unicode Characters in your Command lines - Example: '\uE000'
     #ServerCommands means that the Command will be executed by the Server
     serverCommands:
@@ -552,7 +554,8 @@ Under the point ``drugs`` you can create own drugs. Here is an example:
 
 Note:
 
-If you use an ItemsAdder item that has an event cooldown, the cooldown will be ignored. This doesn't affect durabilty from the custom item.
+If you use an ItemsAdder item that has an event cooldown, the cooldown will be ignored. This doesn't affect durabilty
+from the custom item.
 
 ---
 
@@ -722,24 +725,30 @@ The Textures are defined under `assets/minecraft/textures/font/`
 
 Anmerkung:
 
-Wenn bei einem ItemsAdder Items ein Event Cooldown verwendet wird, wird dies ignoriert. Dies trifft nicht auf die Haltbarkeit von einem Custom Item zu.
+Wenn bei einem ItemsAdder Items ein Event Cooldown verwendet wird, wird dies ignoriert. Dies trifft nicht auf die
+Haltbarkeit von einem Custom Item zu.
 
 Anmerkung:
 
-Wenn bei einem ItemsAdder Items ein Event Cooldown verwendet wird, wird dies ignoriert. Dies trifft nicht auf die Haltbarkeit von einem Custom Item zu.
+Wenn bei einem ItemsAdder Items ein Event Cooldown verwendet wird, wird dies ignoriert. Dies trifft nicht auf die
+Haltbarkeit von einem Custom Item zu.
 
 Anmerkung:
 
-Wenn bei einem ItemsAdder Items ein Event Cooldown verwendet wird, wird dies ignoriert. Dies trifft nicht auf die Haltbarkeit von einem Custom Item zu.
+Wenn bei einem ItemsAdder Items ein Event Cooldown verwendet wird, wird dies ignoriert. Dies trifft nicht auf die
+Haltbarkeit von einem Custom Item zu.
 
 Anmerkung:
 
-Wenn bei einem ItemsAdder Items ein Event Cooldown verwendet wird, wird dies ignoriert. Dies trifft nicht auf die Haltbarkeit von einem Custom Item zu.
+Wenn bei einem ItemsAdder Items ein Event Cooldown verwendet wird, wird dies ignoriert. Dies trifft nicht auf die
+Haltbarkeit von einem Custom Item zu.
 
 Anmerkung:
 
-Wenn bei einem ItemsAdder Items ein Event Cooldown verwendet wird, wird dies ignoriert. Dies trifft nicht auf die Haltbarkeit von einem Custom Item zu.
+Wenn bei einem ItemsAdder Items ein Event Cooldown verwendet wird, wird dies ignoriert. Dies trifft nicht auf die
+Haltbarkeit von einem Custom Item zu.
 
 Anmerkung:
 
-Wenn bei einem ItemsAdder Items ein Event Cooldown verwendet wird, wird dies ignoriert. Dies trifft nicht auf die Haltbarkeit von einem Custom Item zu.
+Wenn bei einem ItemsAdder Items ein Event Cooldown verwendet wird, wird dies ignoriert. Dies trifft nicht auf die
+Haltbarkeit von einem Custom Item zu.
