@@ -46,27 +46,26 @@ entzogen werden. Abhängig vom Permission Plugin ist dies möglich durch:
 | drugsadder.plant.harvest             | Erlaubt Pflanzen zu ernten                                     |                 |
 |                                      |                                                                |                 |
 | **drugsadder.cmd**                   | Zugriff auf alles im Command                                   |                 |
-| drugsadder.cmd.reload                | Reloaden des Plugins                                           |                 |
-| drugsadder.cmd.help                  | Hilfe zum Command erhalten                                     |                 |
+| *drugsadder.cmd.reload*              | Reloaden des Plugins                                           |                 |
 | *drugsadder.cmd.info*                |                                                                |                 |
 | *drugsadder.cmd.list*                |                                                                |                 |
 | *drugsadder.cmd.player*              |                                                                |                 |
+| *drugsadder.cmd.give*                |                                                                |                 |
 |                                      |                                                                |                 |
 | **drugsadder.cmd.info**              | Infos über Drogen, Rezepte und Spieler zu erhalten             |                 |
-| *drugsadder.cmd.info.player*         |                                                                |                 |
 | drugsadder.cmd.info.drugs            | Infos über eine Droge                                          |                 |
 | *drugsadder.cmd.info.recipes*        |                                                                |                 |
-|                                      |                                                                |                 |
-| **drugsadder.cmd.info.player**       | Infos über Spieler und auch sich selbst                        |                 |
-| drugsadder.cmd.info.player.other     | Infos über andere Spieler                                      |                 |
+| drugsadder.cmd.info.customitems      | Infos über ein CustomItem                                      |                 |
+| drugsadder.cmd.info.plants           | Infos über eine Pflanze                                        |                 |
 |                                      |                                                                |                 |
 | **drugsadder.cmd.info.recipes**      | Infos über Rezepte                                             |                 |
-| drugsadder.cmd.info.recipes.barrel   | Infos über Fass rezepte                                        |                 |
-| drugsadder.cmd.info.recipes.press    | Infos über Press rezepte                                       |                 |
-| drugsadder.cmd.info.recipes.table    | Infos über Labortischrezepte                                   |                 |
-| drugsadder.cmd.info.recipes.crafting | Infos über Crafting rezepte                                    |                 |
-| drugsadder.cmd.info.recipes.crafter  | Infos über Crafter rezepte                                     |                 |
-| drugsadder.cmd.info.recipes.furnace  | Infos über Offen rezepte                                       |                 |
+| drugsadder.cmd.info.recipes.all      | Infos über ein Rezepte                                         |                 |
+| drugsadder.cmd.info.recipes.barrel   | Infos über ein Fass rezepte                                    |                 |
+| drugsadder.cmd.info.recipes.press    | Infos über ein Press rezepte                                   |                 |
+| drugsadder.cmd.info.recipes.table    | Infos über ein Labortischrezepte                               |                 |
+| drugsadder.cmd.info.recipes.crafting | Infos über ein Crafting rezepte                                |                 |
+| drugsadder.cmd.info.recipes.crafter  | Infos über ein Crafter rezepte                                 |                 |
+| drugsadder.cmd.info.recipes.furnace  | Infos über ein Offen rezepte                                   |                 |
 |                                      |                                                                |                 |
 | **drugsadder.cmd.list**              | Listet alle Drogen, Rezepte oder CustomItems auf               |                 |
 | drugsadder.cmd.list.drugs            | Listet alle Drogen                                             |                 |
@@ -74,13 +73,24 @@ entzogen werden. Abhängig vom Permission Plugin ist dies möglich durch:
 | drugsadder.cmd.list.customitems      | Listet alle CustomItems                                        |                 |
 |                                      |                                                                |                 |
 | **drugsadder.cmd.list.recipes**      | Listet Alle Rezepte                                            |                 |
-| drugsadder.cmd.list.recipes.barrel   | Listet ale Fass rezepte                                        |                 |
+| drugsadder.cmd.list.recipes.all      | Listet alle Rezepte                                            |                 |
+| drugsadder.cmd.list.recipes.barrel   | Listet alle Fass rezepte                                       |                 |
 | drugsadder.cmd.list.recipes.press    | Listet alle Press rezepte                                      |                 |
 | drugsadder.cmd.list.recipes.table    | Listet alle Labortischrezepte                                  |                 |
 | drugsadder.cmd.list.recipes.crafting | Listet alle Crafting rezepte                                   |                 |
 | drugsadder.cmd.list.recipes.crafter  | Listet alle Crafter rezepte                                    |                 |
 | drugsadder.cmd.list.recipes.furnace  | Listet alle Offen Rezepte                                      |                 |
 |                                      |                                                                |                 |
-| **drugsadder.cmd.player**            | Setzt die Werte eines Spielers oder von dir selbst             |                 |
+| **drugsadder.cmd.player**            | Setzt die Werte eines Spielers                                 |                 |
 | drugsadder.cmd.player.set            | Setzt den Wert                                                 |                 |
 | drugsadder.cmd.player.clear          | Setzt den Wert zurück                                          |                 |
+| drugsadder.cmd.player.get            | Erhalte den Wert eines Spielers für eine Droge                 |                 |
+| drugsadder.cmd.player.remove         | Entfernt die Abhängigkeit für eine Droge                       |                 |
+| drugsadder.cmd.player.info           | Erhalte alle Abhängigkeiten eines Spielers für alle Drogen     |                 |
+|                                      |                                                                |                 |
+| **drugsadder.cmd.reload**            | Läd die Config neu                                             |                 |
+|                                      |                                                                |                 |
+| **drugsadder.cmd.give**              | Zugriff auf den geben Command                                  |                 |
+| drugsadder.cmd.give.drugs            | Gib dir eine Droge                                             |                 |
+| drugsadder.cmd.give.customitems      | Gib dir ein CustomItem                                         |                 |
+| drugsadder.cmd.give.plants           | Gib dir eine Pflanze                                           |                 |
