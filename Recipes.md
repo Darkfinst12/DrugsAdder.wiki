@@ -143,7 +143,7 @@ Result: 1x drugsadder:heroin_syringe<br>
 
 |   |       Fuel        |        Material         |       Filter       | Processing Time |
 |:-:|:-----------------:|:-----------------------:|:------------------:|:---------------:|
-| 1 | 1x minecraft:coal | 1x drugsadder:red_pill  | 1x minecraft:paper |       20        |
-| 2 | 1x minecraft:coal | 1x drugsadder:blue_pill | 1x minecraft:paper |       20        |
+| 1 | 1x minecraft:coal | 1x drugsadder:red_pill  | 1x minecraft:paper |       20s        |
+| 2 | 1x minecraft:coal | 1x drugsadder:blue_pill | 1x minecraft:paper |       20s        |
 
 ![Table_Heroin](https://i.imgur.com/fFB10Hs.png)
