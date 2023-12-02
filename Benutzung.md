@@ -6,7 +6,7 @@ Welche Struckturen gibt es und wie werden sie erstellt:
 * [Ofen](#Offen)
 * [Pflanzen](#Pflanzen)
 * [Presse](#Presse)
-* [Werkban](#Werkbank)k
+* [Werkbank](#Werkbank)
 
 ---
 
