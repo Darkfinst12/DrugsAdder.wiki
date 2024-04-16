@@ -1,9 +1,9 @@
-* DrugsAdder.jar in den Plugins-Ordner kopieren
-* Optional Permissions festlegen
-* Server starten
-* **Wichtig** Die generierte config.yml mit der deutschen config ersetzen! Die config aus configs/de/ nehmen und die
-  alte ersetzen.
+## Ersteinrichtung
+* Die DrugsAdder.jar in den Server-Ordner "plugins" kopieren. 
+* Server (Neu-)Starten
 
+Um eine deutsche Konfigurationsdatei zu verwenden kopie die config.yml aus "/configs/de/" in den Hauptordner des Plugins.
+ 
 ### Data.yml
 
 Die data.yml beinhaltet alle gespeicherten Daten des Plugins und sollte nicht gelöscht oder verändert werden.
